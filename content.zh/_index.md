@@ -1,52 +1,44 @@
-* * *
-
-## title: 下载和使用v2box教程  
+---
+title: Download and use v2box  
 type: docs
+---
 
-## v2box 介绍
+***
 
-[v2box](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690)是一款高级vpn代理程序，它通过代理实现安全无缝的互联网连接，以增加使用互联网的安全性和联网体验。
+## v2box Introduction
 
-![v2box介绍](https://v2box.pro/img/v2box-en-001.jpg)
+v2box is an open source vpn software, it supports Android and Apple phones, it can change your ip address to access the internet, for example, if your country does not support chatgpt, you can use this software, v2box is similar to sing-box, clash for window, clash.meta, hiddify, v2box, v2rayNG, shadowrocket, karing, surge, stash, etc., but it has many new features, it can hide your identity on the network, it is faster than VPN, if you need a more stable and secure network environment, please use a paid network node. v2box supports many protocols, such as shadowrockets, vmess, vless, reality, Trojan and other protocols.
 
-- 上图是v2box在mac苹果电脑上的安装展示
+## v2box download
 
-v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box&hl=en_US)和苹果系统，最近几个月， v2box在同类软件中脱颖而出，比如它支持苹果用户，并且不收费，不像[shadowrocke](https://apps.apple.com/us/app/shadowrocket/id932747118)t还要收费2.99美金，还有shash这么软件虽然好用，但是，下载要收费，v2box就解决了这个问题，免费下载，使用简单，安全没有病毒。
-同时，v2box也支持很多的网络代理协议，比如vmess、 vless、shadorocks、ssh、https、reality，Trojan，Socks,wireguard等协议。
+- [Download from Google Play](https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box&hl=en_US)
+- [Download from Apple Store](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690)
+- [Cloud storage download link 1](https://u.pcloud.link/publink/show?code=XZ0eyU0ZpClqXnbn4dbiAtPfTXGBzutVobRV)
+- [Cloud storage download link 2](https://drive.filen.io/d/11268b14-6b24-43c5-a6b5-bd8a1c2f0c65#pwquEqkwKt1ZEX2LAwmefdy4qPK84YoU)
 
-## download
+## v2box import vpn node
 
-- [通过Google Play下载v2box](https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box&hl=en_US)
-- [通过Apple Store下载v2box](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690)
-- [网盘下载地址 1](https://u.pcloud.link/publink/show?code=XZ0eyU0ZpClqXnbn4dbiAtPfTXGBzutVobRV)
-- [网盘下载地址 2](https://drive.filen.io/d/11268b14-6b24-43c5-a6b5-bd8a1c2f0c65#pwquEqkwKt1ZEX2LAwmefdy4qPK84YoU)
+- After installing v2box, click on "configs" at the bottom of the software
 
-## 安装
+![v2box介绍](https://v2box.pro/img/v2box-en00001.jpg)
 
-- 苹果手机[打开appstore](https://www.apple.com/app-store/)，登录[美国苹果id](https://bnb.lat/buy/2)，其他国家也可以，不能是中国id,因为中国地区，没有v2box这个软件
-- 然后搜索，**v2box**这软件
-
-- 点击小云朵安装软件，打开软件以后软件界面如下
-
-![v2box介绍](https://v2box.pro/img/v2box-en-002.jpg)
+- Then click on the QR code button in the top left corner of the software
 
 
-## v2box导入vpn节点
+![v2box介绍](https://v2box.pro/img/v2box-en00002.jpg)
 
-- 点击软件下方-配置。然后点击软件左上角的二维码
+- Scan the QR code I provided; this is the v2box node I set up
 
-![v2box介绍](https://v2box.pro/img/v2box-en-003.jpg)
 
-- 软件会打开相机，扫描下方的二维码，导入节点即可
+![v2box介绍](https://v2box.pro/img/v2box-en00005.jpg)
 
-![v2box介绍](https://v2box.pro/img/v2box-en-007.jpg)
+- Select the v2box node I imported, then click "connect."
 
-- 随后会看到成功导入节点
+![v2box介绍](https://v2box.pro/img/v2box-en00004.jpg)
 
-![v2box介绍](https://v2box.pro/img/v2box-en-006.jpg)
+- Now you are connected to a more open internet
 
-- 点击导入成功的节点，然后滑动链接，即可连接网络
+![v2box介绍](https://v2box.pro/img/v2box-en0001.jpg)
 
-![v2box介绍](https://v2box.pro/img/v2box-en-008.jpg)
+- [Click here to get more **v2box** nodes](https://v2box.pro/docs/How-to-use/Get-free-VPN-node/)
 
-- [点击这里购买节点](https://bnb.lat/buy/3)
