@@ -1,5 +1,5 @@
 ---
-title: Download and use v2box  
+title: Download and use v2box
 type: docs
 ---
 
