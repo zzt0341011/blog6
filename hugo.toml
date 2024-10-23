@@ -40,7 +40,7 @@ enableGitInfo = true
 # [[menu.before]]
 [[menu.after]]
   name = "shop"
-  url = "https://bnb.lat"
+  url = "https://bnb.lat/buy/1"
   weight = 20
 
 # [[menu.after]]
