@@ -6,7 +6,7 @@ type: docs
 ***
 ## v2box Introduction
 
-v2box is an open source vpn software, it supports Android and Apple phones, it can change your ip address to access the internet, for example, if your country does not support chatgpt, you can use this software, v2box is similar to sing-box, clash for window, clash.meta, hiddify, v2box, v2rayNG, shadowrocket, karing, surge, stash, etc., but it has many new features, it can hide your identity on the network, it is faster than VPN, if you need a more stable and secure network environment, please use a paid network node. v2box supports many protocols, such as shadowrockets, vmess, vless, reality, Trojan and other protocols.
+v2box is an open source vpn software, it supports Android and Apple phones, it can change your ip address to access the internet, for example, if your country does not support chatgpt, you can use this software, v2box is similar to [sing-box](https://sing-box.info/), clash for window, clash.meta, hiddify, v2box, v2rayNG, shadowrocket, karing, surge, stash, etc., but it has many new features, it can hide your identity on the network, it is faster than VPN, if you need a more stable and secure network environment, please use a paid network node. v2box supports many protocols, such as shadowrockets, vmess, vless, reality, Trojan and other protocols.
 
 ## v2box download
 
@@ -39,5 +39,5 @@ v2box is an open source vpn software, it supports Android and Apple phones, it c
 
 ![v2box介绍](https://v2box.pro/img/v2box-en0001.jpg)
 
-- [Click here to get more **v2box** nodes](https://v2box.pro/docs/How-to-use/Get-free-VPN-node/)
+- [1 year for $5, unlimited data](https://bnb.lat/buy/1)
 

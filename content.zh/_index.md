@@ -50,4 +50,4 @@ v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexa
 
 ![v2box介绍](https://v2box.pro/img/v2box-en-008.jpg)
 
-- [点击这里购买节点](https://bnb.lat/buy/3)
+- [1年37元，无限流量](https://bnb.lat/buy/3)
