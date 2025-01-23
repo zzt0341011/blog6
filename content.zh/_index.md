@@ -22,6 +22,14 @@ v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexa
 - [网盘下载地址 1](https://pan1.mene.lol/s/vZIG)
 - [网盘下载地址 2](https://drive.filen.io/d/11268b14-6b24-43c5-a6b5-bd8a1c2f0c65#pwquEqkwKt1ZEX2LAwmefdy4qPK84YoU)
 
+## 获得稳定的vpn节点，1年只要5美金
+
+1. 下载和注册加密货币交易所，比如[okx](https://chouyi.blue/join/70251770)、bitget
+2. 购买加密货币，比如:USDT、USDC
+3. 向我付款USDT，网络选择trc20：TFidVPgC4tmPwz5qVgVjpDvDgaW4D1TCh2
+4. USDC付款地址，网络选择polygon：0x859145111f8ef2076a9c7a8c1d2bddb9d7ccf25e
+5. 发送邮件给我，leeulen60@gmail.com  我会将五个国家的vpn节点发给你，无限流量
+
 ## 安装
 
 - 苹果手机[打开appstore](https://www.apple.com/app-store/)，登录[美国苹果id](https://bnb.lat/buy/2)，其他国家也可以，不能是中国id,因为中国地区，没有v2box这个软件

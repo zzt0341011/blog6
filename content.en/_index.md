@@ -15,6 +15,14 @@ v2box is an open source vpn software, it supports Android and Apple phones, it c
 - [Cloud storage download link 1](https://pan1.mene.lol/s/vZIG)
 - [Cloud storage download link 2](https://drive.filen.io/d/11268b14-6b24-43c5-a6b5-bd8a1c2f0c65#pwquEqkwKt1ZEX2LAwmefdy4qPK84YoU)
 
+## Get a stable VPN node for only $5 a year
+
+1. Download and register cryptocurrency exchanges, such as [OKX](https://chouyi.blue/join/70251770) and Bitget
+2. Buy cryptocurrencies, such as: USDT, USDC
+3. Pay me USDT, select trc20 network：TFidVPgC4tmPwz5qVgVjpDvDgaW4D1TCh2
+4. USDC payment address, network select polygon：0x859145111f8ef2076a9c7a8c1d2bddb9d7ccf25e
+5. Send me an email，leeulen60@gmail.com  I will send you VPN nodes in five countries with unlimited traffic
+
 ## v2box import vpn node
 
 - After installing v2box, click on "configs" at the bottom of the software
