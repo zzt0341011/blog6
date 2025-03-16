@@ -50,7 +50,7 @@ v2box — это программное обеспечение VPN с откры
 
 ## Используйте более стабильный узел VPN
 
-1. цена：1Всего 5USDT в год，[Учебное пособие по EuroEasy Payment USDT](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)，Учебное пособие по платежам Binance
+1. цена：1Всего 5USDT в год，[Учебное пособие по EuroEasy Payment USDT](https://v2box.pro/ru/docs/%D0%9A%D0%B0%D0%BA-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C/%D0%9A%D0%B0%D0%BA-%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C-USDT-%D0%B8-%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C-%D0%BD%D0%B0-%D0%B1%D0%B8%D1%80%D0%B6%D0%B5-OKX/)，Учебное пособие по платежам Binance
 2. Описание: 8 национальных vpn-узлов, стабильные, быстрые, поддерживают chatgpt, grok
 3. Доставка: После оплаты отправьте мне скриншот платежа: leeulen60@gmail.com, я отправлю вам узел после его получения.
 4. Адрес для оплаты：TXdE9G1eMpruE7emXuACZ95s1UAUBEYbJr

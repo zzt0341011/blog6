@@ -49,7 +49,7 @@ v2box is an open source vpn software, it supports Android and Apple phones, it c
 
 ## Use a more stable VPN node
 
-1. price:1 Only 5 USD per year，[EuroEasy Payment USDT Tutorial](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)，Binance Payments Tutorial
+1. price:1 Only 5 USD per year，[EuroEasy Payment USDT Tutorial](https://v2box.pro/docs/How-to-use/How-to-buy-USDT-and-pay-on-OKX-exchange/)，Binance Payments Tutorial
 2. Description: 8 national vpn nodes, stable, fast, support chatgpt, grok
 3. Shipping: After payment, send me a screenshot of the payment: leeulen60@gmail.com, I will send you the node after receiving it.
 4. Payment address：TXdE9G1eMpruE7emXuACZ95s1UAUBEYbJr
