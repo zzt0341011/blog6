@@ -4,7 +4,7 @@ If you have higher requirements for the network, you don’t want to use a free 
 - My email address：leeulen60@gmail.com
 - If you think my free vpn node is good：
 - 8 countries vpn nodes price only 1 year 5usdt, this is my payment address
-- TEfFAxdLjgBQa3c4gKKkXciZCrQbgNwA6S
+- TPzqnoYFgriuJ1JZGwBS7xd3PQZwN7Nc3z
 - My payment QR code：
 
 ![v2box介绍](https://v2box.pro/img/okx-pay2.jpg)

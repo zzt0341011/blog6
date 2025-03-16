@@ -8,7 +8,7 @@
 
 - [google商店下载欧易](https://play.google.com/store/apps/details?id=com.okinc.okex.gp&hl=en_US)
 
-- [网盘下载欧易](https://pan1.mene.lol/s/D3qCa)
+- [网盘下载欧易](https://pan1.mene.lol/s/wqVtZ?path=%2F)
 
 
 ## 注册和认证欧易
@@ -99,7 +99,7 @@
 ![okx-fukuan0094.jpg](https://v2box.pro/img/okx-fukuan0094.jpg)
 
 
-- 输入转账金额，这里是5，地址是：TYRC7XHxSou4anB2i8qSU3aAjUbWeyrvBD
+- 输入转账金额，这里是5，地址是：TPzqnoYFgriuJ1JZGwBS7xd3PQZwN7Nc3z
 - 输入账户密码，和验证码以后，等待转账成功，一般10分钟左右
 
 

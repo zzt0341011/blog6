@@ -9,7 +9,7 @@
 - 5、我的邮箱地址：leeulen60@gmail.com
 - 6、点击这里仅需10USDT即可获得稳定高速的节点
 - 7、如果你想赞助我，这是我的收款码，trc20 ,usdt收款
-- 8、TEfFAxdLjgBQa3c4gKKkXciZCrQbgNwA6S
+- 8、TPzqnoYFgriuJ1JZGwBS7xd3PQZwN7Nc3z
 - 9、这是我的收款二维码：![usdt-pay](https://getfreevpn.info/img/usdt-pay.jpg)
 - 10、[点击这里购买v2box节点](https://bnb.lat/buy/3)
 - 11、我的邮箱地址：leeulen60@gmail.com

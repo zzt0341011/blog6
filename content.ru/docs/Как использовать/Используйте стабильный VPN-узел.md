@@ -5,7 +5,7 @@
 - Если вы считаете, что мой бесплатный VPN-узел хорош：
 - Я предоставлю вам качественные VPN-узлы в 8 странах
 - Цена этого продукта составляет 1,5 доллара США.
-- TXdE9G1eMpruE7emXuACZ95s1UAUBEYbJr
+- TPzqnoYFgriuJ1JZGwBS7xd3PQZwN7Nc3z
 - Мой платежный QR-код：
 
 ![v2box介绍](https://v2box.pro/img/okx-pay2.jpg)
