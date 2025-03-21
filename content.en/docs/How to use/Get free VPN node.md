@@ -97,11 +97,10 @@ vless://26721978-890e-4946-bafa-cb03c9ff7f4a@fi.zytro.su:38142?encryption=none&s
 ```
 * * *
 
-## Use a more stable VPN node
 
-1. price:1 Only 5 USD per year，[EuroEasy Payment USDT Tutorial](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)，Binance Payments Tutorial
-2. Description: 8 national vpn nodes, stable, fast, support chatgpt, grok
-3. Shipping: After payment, send me a screenshot of the payment: leeulen60@gmail.com, I will send you the node after receiving it.
-4. Payment address：TPzqnoYFgriuJ1JZGwBS7xd3PQZwN7Nc3z
-5. You can also scan the code to pay：
-![v2box介绍](https://v2box.pro/img/okx-pay2.jpg)
+## Get a stable VPN node for only $5 a year
+
+- Contains VPN nodes in the United States, France, Germany, the United Kingdom, Japan, Singapore, Bulgaria, etc.
+- [EuroEasy Payment USDT Tutorial](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)
+
+[![vpn-node-buy](https://v2box.pro/img/buy-vpn.jpg)](https://pay.v2box.pro)
