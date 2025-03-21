@@ -97,11 +97,10 @@ vless://26721978-890e-4946-bafa-cb03c9ff7f4a@fi.zytro.su:38142?encryption=none&s
 ```
 * * *
 
-## Используйте более стабильный узел VPN
+## Получите стабильный VPN-узел всего за 5 долларов в год
 
-1. цена：1Всего 5USDT в год，[Учебное пособие по EuroEasy Payment USDT](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)，Учебное пособие по платежам Binance
-2. Описание: 8 национальных vpn-узлов, стабильные, быстрые, поддерживают chatgpt, grok
-3. Доставка: После оплаты отправьте мне скриншот платежа: leeulen60@gmail.com, я отправлю вам узел после его получения.
-4. Адрес для оплаты：TPzqnoYFgriuJ1JZGwBS7xd3PQZwN7Nc3z
-5. Вы также можете отсканировать код для оплаты：
-![v2box介绍](https://v2box.pro/img/okx-pay2.jpg)
+- Содержит VPN-узлы в США, Франции, Германии, Великобритании, Японии, Сингапуре, Болгарии и т. д.
+
+[![vpn-узел-купить](https://v2box.pro/img/buy-vpn.jpg)](https://pay.v2box.pro)
+
+- [Учебное пособие по EuroEasy Payment USDT](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)

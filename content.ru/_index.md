@@ -13,15 +13,15 @@ v2box — это программное обеспечение VPN с откры
 - [Загрузить из Google Play](https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box&hl=en_US)
 - [Загрузить из Apple Store](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690)
 - [Ссылка для скачивания облачного хранилища 1](https://pan1.mene.lol/s/vZIG)
-- [Ссылка для скачивания облачного хранилища 2](https://drive.filen.io/d/11268b14-6b24-43c5-a6b5-bd8a1c2f0c65#pwquEqkwKt1ZEX2LAwmefdy4qPK84YoU)
+
 
 ## Получите стабильный VPN-узел всего за 5 долларов в год
 
-1. Загрузите и зарегистрируйтесь на криптовалютных биржах, таких как [OKX](https://chouyi.blue/join/70251770) и Bitget
-2. Купить криптовалюты, такие как: USDT, USDC
-3. Заплатите мне USDT, выберите сеть trc20：TFidVPgC4tmPwz5qVgVjpDvDgaW4D1TCh2
-4. Адрес оплаты USDC, сетевой выбор полигона：0x859145111f8ef2076a9c7a8c1d2bddb9d7ccf25e
-5. Напишите мне на почту leeulen60@gmail.com, и я отправлю вам VPN-узлы в пяти странах с неограниченным объемом данных.
+- Содержит VPN-узлы в США, Франции, Германии, Великобритании, Японии, Сингапуре, Болгарии и т. д.
+
+[![vpn-узел-купить](https://v2box.pro/img/buy-vpn.jpg)](https://pay.v2box.pro)
+
+- [Учебное пособие по EuroEasy Payment USDT](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)
 
 
 ## v2box импорт vpn-узел
@@ -48,14 +48,13 @@ v2box — это программное обеспечение VPN с откры
 
 ![введение в v2box](https://v2box.pro/img/v2box-en0001.jpg)
 
-## Используйте более стабильный узел VPN
+## Получите стабильный VPN-узел всего за 5 долларов в год
 
-1. цена：1Всего 5USDT в год，[Учебное пособие по EuroEasy Payment USDT](https://v2box.pro/ru/docs/%D0%9A%D0%B0%D0%BA-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C/%D0%9A%D0%B0%D0%BA-%D0%BA%D1%83%D0%BF%D0%B8%D1%82%D1%8C-USDT-%D0%B8-%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B8%D1%82%D1%8C-%D0%BD%D0%B0-%D0%B1%D0%B8%D1%80%D0%B6%D0%B5-OKX/)，Учебное пособие по платежам Binance
-2. Описание: 8 национальных vpn-узлов, стабильные, быстрые, поддерживают chatgpt, grok
-3. Доставка: После оплаты отправьте мне скриншот платежа: leeulen60@gmail.com, я отправлю вам узел после его получения.
-4. Адрес для оплаты：TXdE9G1eMpruE7emXuACZ95s1UAUBEYbJr
-5. Вы также можете отсканировать код для оплаты：
-![v2box介绍](https://v2box.pro/img/okx-pay2.jpg)
+- Содержит VPN-узлы в США, Франции, Германии, Великобритании, Японии, Сингапуре, Болгарии и т. д.
+
+[![vpn-узел-купить](https://v2box.pro/img/buy-vpn.jpg)](https://pay.v2box.pro)
+
+- [Учебное пособие по EuroEasy Payment USDT](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)
 
 
 

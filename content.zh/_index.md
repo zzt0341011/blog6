@@ -54,11 +54,10 @@ v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexa
 
 
 
-## 使用更加稳定的vpn节点
+## 每年仅需 5 美元即可获得稳定的 VPN 节点
 
-1. 价格：1只要年5USDT，[欧易付款usdt教程](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)，币安付款教程
-2. 描述：8个国家vpn节点，稳定、快速，支持chatgpt，grok
-3. 发货：付款以后，发送付款截图给我：leeulen60@gmail.com，收到以后我发节点给你
-4. 付款地址：TXdE9G1eMpruE7emXuACZ95s1UAUBEYbJr
-5. 也可以扫码付款：
-![v2box介绍](https://v2box.pro/img/okx-pay2.jpg)
+- 包含美国、法国、德国、英国、日本、新加坡、保加利亚等VPN节点。
+
+[![vpn-节点购买](https://v2box.pro/img/buy-vpn.jpg)](https://pay.v2box.pro)
+
+- [EuroEasy 支付 USDT 教程](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)
