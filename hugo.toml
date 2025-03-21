@@ -39,7 +39,7 @@ enableGitInfo = true
 [menu]
 # [[menu.before]]
 [[menu.after]]
-  name = "shop"
+  name = "VPN Node Purchase"
   url = "https://bnb.lat/buy/1"
   weight = 20
 
