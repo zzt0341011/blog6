@@ -40,7 +40,7 @@ enableGitInfo = true
 # [[menu.before]]
 [[menu.after]]
   name = "VPN Node Purchase"
-  url = "https://bnb.lat/buy/1"
+  url = "https://pay.v2box.pro"
   weight = 20
 
 # [[menu.after]]
