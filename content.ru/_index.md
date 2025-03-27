@@ -15,13 +15,7 @@ v2box — это программное обеспечение VPN с откры
 - [Ссылка для скачивания облачного хранилища 1](https://pan1.mene.lol/s/vZIG)
 
 
-## Получите стабильный VPN-узел всего за 5 долларов в год
 
-- Содержит VPN-узлы в США, Франции, Германии, Великобритании, Японии, Сингапуре, Болгарии и т. д.
-
-[![vpn-узел-купить](https://v2box.pro/img/buy-vpn.jpg)](https://pay.v2box.pro)
-
-- [Учебное пособие по EuroEasy Payment USDT](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)
 
 
 ## v2box импорт vpn-узел
@@ -48,13 +42,9 @@ v2box — это программное обеспечение VPN с откры
 
 ![введение в v2box](https://v2box.pro/img/v2box-en0001.jpg)
 
-## Получите стабильный VPN-узел всего за 5 долларов в год
+## [5USDT в год на покупку VPN-узлов в 8 странах](https://v2box.pro/ru/docs/%D0%9A%D0%B0%D0%BA-%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C/%D0%98%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D1%83%D0%B9%D1%82%D0%B5-%D1%81%D1%82%D0%B0%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-VPN-%D1%83%D0%B7%D0%B5%D0%BB/)
 
-- Содержит VPN-узлы в США, Франции, Германии, Великобритании, Японии, Сингапуре, Болгарии и т. д.
 
-[![vpn-узел-купить](https://v2box.pro/img/buy-vpn.jpg)](https://pay.v2box.pro)
-
-- [Учебное пособие по EuroEasy Payment USDT](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)
 
 
 

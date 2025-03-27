@@ -6,7 +6,7 @@ type: docs
 * * *
 ## v2box 介绍
 
-[v2box](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690)是一款高级vpn代理程序，它通过代理实现安全无缝的互联网连接，以增加使用互联网的安全性和联网体验。
+[v2box](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690)是一款高级vpn代理程序，它通过代理实现安全无缝的互联网连接，以增加使用互联网的安全性和联网体验。他和这些软件类似，hiddify，karing，surge，stash, [shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118),[v2rayNG](https://play.google.com/store/apps/details?id=com.v2ray.ang&hl=en),。
 
 ![v2box介绍](https://v2box.pro/img/v2box-en-001.jpg)
 
@@ -54,10 +54,5 @@ v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexa
 
 
 
-## 每年仅需 5 美元即可获得稳定的 VPN 节点
+## [每年5USDT购买8国vpn节点](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E8%B4%AD%E4%B9%B0v2box%E8%8A%82%E7%82%B9/)
 
-- 包含美国、法国、德国、英国、日本、新加坡、保加利亚等VPN节点。
-
-[![vpn-节点购买](https://v2box.pro/img/buy-vpn.jpg)](https://pay.v2box.pro)
-
-- [EuroEasy 支付 USDT 教程](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)
