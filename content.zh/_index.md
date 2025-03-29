@@ -54,5 +54,5 @@ v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexa
 
 
 
-## [每年5USDT购买8国vpn节点](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E8%B4%AD%E4%B9%B0v2box%E8%8A%82%E7%82%B9/)
+## [每年5USDT购买8国vpn节点](https://pay.v2box.pro)
 

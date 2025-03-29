@@ -16,6 +16,7 @@ v2box is an open source vpn software, it supports Android and Apple phones, it c
 
 
 ## v2box import vpn node
+## [Eight countries VPN nodes annual fee 5USDT](https://pay.v2box.pro)
 
 - After installing v2box, click on "configs" at the bottom of the software
 
