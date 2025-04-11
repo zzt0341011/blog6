@@ -46,7 +46,7 @@
 
 ![okx-fukuan005.jpg](https://v2box.pro/img/okx-fukuan005.jpg)
 
-- 因为交易中有手续费，所以，我们这里购买10美金，金额填入80人民币
+- 因为交易中有手续费，所以，我们这里购买6美金，金额大概50人民币
 - 然后点击获取付款方式，付款给卖家
 
 
@@ -99,11 +99,27 @@
 ![okx-fukuan0094.jpg](https://v2box.pro/img/okx-fukuan0094.jpg)
 
 
-- 输入转账金额，这里是5，地址是：TPzqnoYFgriuJ1JZGwBS7xd3PQZwN7Nc3z
-- 输入账户密码，和验证码以后，等待转账成功，一般10分钟左右
+- 转账地址是：0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b
+![bian-1-005.jpg](https://v2box.pro/img/bian-1-005.jpg)
+- 图片上的1位置，输入付款地址也可以扫码导入
 
 
-![okx-fukuan0095.jpg](https://v2box.pro/img/okx-fukuan0095.jpg)
+![usdt-arb.jpg](https://v2box.pro/img/usdt-arb.jpg)
+
+- 图片上的2位置，选择Arbitrum One,和图片上保持一致
+
+- 图片上的3位置，输入转账金额加上手续费，手续费在5位置，我这里填写5.13
+
+- 图片上的4位置，是转账金额，必须保证是5
+
+- 点击提现，输入账户密码，和验证码以后，等待转账成功，一般10分钟左右
+
+
+
+
+
+
+
 
 - 最后截图转账成功，然后把图片发到邮件，leeulen60@gmail.com
 - 我收到邮件以后，会发给你6个国家的节点和使用教程
