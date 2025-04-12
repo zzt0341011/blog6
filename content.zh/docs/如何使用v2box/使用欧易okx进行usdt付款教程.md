@@ -92,7 +92,7 @@
 
 ![okx-fukuan0093.jpg](https://v2box.pro/img/okx-fukuan0093.jpg)
 
-- 点击tron网络
+- 网络选择，一定要选择Arbitrum One,这里别看图片
 
 
 
