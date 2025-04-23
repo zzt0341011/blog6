@@ -26,7 +26,7 @@ v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexa
 
 ## 安装
 
-- 苹果手机[打开appstore](https://www.apple.com/app-store/)，登录[美国苹果id](https://bnb.lat/buy/2)，其他国家也可以，不能是中国id,因为中国地区，没有v2box这个软件
+- 苹果手机[打开appstore](https://www.apple.com/app-store/)，登录美国苹果id，其他国家也可以，不能是中国id,因为中国地区，没有v2box这个软件
 - 然后搜索，**v2box**这软件
 
 - 点击小云朵安装软件，打开软件以后软件界面如下
