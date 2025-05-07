@@ -15,7 +15,7 @@ type: docs
 v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box&hl=en_US)和苹果系统，最近几个月， v2box在同类软件中脱颖而出，比如它支持苹果用户，并且不收费，不像[shadowrocke](https://apps.apple.com/us/app/shadowrocket/id932747118)t还要收费2.99美金，还有shash这么软件虽然好用，但是，下载要收费，v2box就解决了这个问题，免费下载，使用简单，安全没有病毒。
 同时，v2box也支持很多的网络代理协议，比如vmess、 vless、shadorocks、ssh、https、reality，Trojan，Socks,wireguard等协议。
 
-## download
+## 下载
 
 - [通过Google Play下载v2box](https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box&hl=en_US)
 - [通过Apple Store下载v2box](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690)
@@ -26,7 +26,7 @@ v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexa
 
 ## 安装
 
-- 苹果手机[打开appstore](https://www.apple.com/app-store/)，登录美国苹果id，其他国家也可以，不能是中国id,因为中国地区，没有v2box这个软件
+- 苹果手机[打开appstore](https://www.apple.com/app-store/)，登录[美国苹果id](https://bnb.lat/buy/2)，其他国家也可以，不能是中国id,因为中国地区，没有v2box这个软件
 - 然后搜索，**v2box**这软件
 
 - 点击小云朵安装软件，打开软件以后软件界面如下
@@ -52,7 +52,11 @@ v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexa
 
 ![v2box介绍](https://v2box.pro/img/v2box-en-008.jpg)
 
+- 使用更加稳定的vpn节点
+- 请给我发邮件：leeulen60@gmail.com
 
 
-## [每年5USDT购买8国vpn节点](https://pay.v2box.pro)
+
+## [每年5美金购买8国vpn节点](https://pay.v2box.pro)
+## [使用欧易进行USDT付款教程](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)
 
