@@ -189,9 +189,8 @@ vless://1a79d43f-b41c-496b-a241-dcbeefa81f0e@31.24.253.96:8443?encryption=none&s
 * * *
 
 
-## [Eight countries VPN nodes annual fee 5USDT](https://pay.v2box.pro)
+## [Eight countries VPN nodes annual fee 10USDT](https://pay.v2box.pro)
 
 - Contains VPN nodes in the United States, France, Germany, the United Kingdom, Japan, Singapore, Bulgaria, etc.
 - [EuroEasy Payment USDT Tutorial](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)
 
-[![vpn-node-buy](https://v2box.pro/img/buy-vpn.jpg)](https://pay.v2box.pro)
