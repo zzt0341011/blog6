@@ -70,10 +70,14 @@ Since OKX cannot be directly downloaded in mainland China, an external network c
 
 ![okx-fukuan0094.jpg](https://v2box.pro/img/okx-en-0094.jpg)
 
-- Enter the transfer amount, here it’s 5, and the address is: TPzqnoYFgriuJ1JZGwBS7xd3PQZwN7Nc3z
-- Enter your account password and verification code, then wait for the transfer to complete, usually within about 10 minutes:
+### Stable VPN Nodes in 8 Countries – Annual Fee: 10 USDT
+
+1. **Price:** 10 USDT per year. Includes nodes from the following countries: USA, France, UK, Germany, Bulgaria, Singapore, Japan, and Poland.
+2. **Payment Address:** `0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b`
+   **Network:** Arbitrum One
+3. Take a screenshot of the successful payment page and send it to this email: **[leeulen60@gmail.com](mailto:leeulen60@gmail.com)**
+4. After I receive your email, I will send you the VPN node details.
 
 ![okx-fukuan0095.jpg](https://v2box.pro/img/okx-en-0095.jpg)
 
-- Finally, take a screenshot of the successful transfer and send the image to the email: leeulen60@gmail.com
-- After I receive the email, I will send you nodes for six countries along with usage instructions.
+

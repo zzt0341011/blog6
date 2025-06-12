@@ -16,7 +16,14 @@ v2box is an open source vpn software, it supports Android and Apple phones, it c
 
 
 ## v2box import vpn node
-## [Eight countries VPN nodes annual fee 5USDT](https://pay.v2box.pro)
+
+### Stable VPN Nodes in 8 Countries – Annual Fee: 10 USDT
+
+1. **Price:** 10 USDT per year. Includes nodes from the following countries: USA, France, UK, Germany, Bulgaria, Singapore, Japan, and Poland.
+2. **Payment Address:** `0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b`
+   **Network:** Arbitrum One
+3. Take a screenshot of the successful payment page and send it to this email: **[leeulen60@gmail.com](mailto:leeulen60@gmail.com)**
+4. After I receive your email, I will send you the VPN node details.
 
 - After installing v2box, click on "configs" at the bottom of the software
 

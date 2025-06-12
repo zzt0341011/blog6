@@ -49,14 +49,16 @@ v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexa
 ![v2box介绍](https://v2box.pro/img/v2box-en-006.jpg)
 
 - 点击导入成功的节点，然后滑动链接，即可连接网络
+- 这个节点，每隔半个小时，断线一次
 
 ![v2box介绍](https://v2box.pro/img/v2box-en-008.jpg)
 
-- 使用更加稳定的vpn节点
-- 请给我发邮件：leeulen60@gmail.com
+## 使用更加稳定的vpn节点
+1. 价格：每年10usdt，包含：美国、法国、英国、德国、保加利亚、新加坡、日本、波兰等国节点
+2. 付款地址：0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b    网络选择：Arbitrum One
+3. 截图付款成功页面，给我发邮件：leeulen60@gmail.com
+4. 收到邮件以后，我把vpn节点发送给你
 
 
-
-## [每年5美金购买8国vpn节点](https://pay.v2box.pro)
 ## [使用欧易进行USDT付款教程](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)
 
