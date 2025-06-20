@@ -12,7 +12,7 @@ v2box — это программное обеспечение VPN с откры
 
 - [Загрузить из Google Play](https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box&hl=en_US)
 - [Загрузить из Apple Store](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690)
-- [Ссылка для скачивания облачного хранилища 1](https://pan1.mene.lol/s/vZIG)
+- [Ссылка для скачивания облачного хранилища 1](https://pan1.mene.lol/s/k80SQ)
 
 
 

@@ -19,7 +19,7 @@ v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexa
 
 - [通过Google Play下载v2box](https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box&hl=en_US)
 - [通过Apple Store下载v2box](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690)
-- [网盘下载地址 1](https://pan1.mene.lol/s/vZIG)
+- [网盘下载地址 1](https://pan1.mene.lol/s/k80SQ)
 
 
 
