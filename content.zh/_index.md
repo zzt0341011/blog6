@@ -6,7 +6,7 @@ type: docs
 * * *
 ## v2box 介绍
 
-[v2box](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690)是一款高级vpn代理程序，它通过代理实现安全无缝的互联网连接，以增加使用互联网的安全性和联网体验。他和这些软件类似，hiddify，karing，surge，stash, [shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118),[v2rayNG](https://play.google.com/store/apps/details?id=com.v2ray.ang&hl=en),。
+[v2box](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690)是一款高级vpn代理程序，它通过代理实现安全无缝的互联网连接，以增加使用互联网的安全性和联网体验。他和这些软件类似，[hiddify](https://hiddify.me/zh)，[karing](https://karing.biz/zh)，[mahsang](https://mahsang.pro),[nekobox](https://nekobox.info/zh),[flclash](https://flclash.xyz/zh),surge，stash, [shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118),[v2rayNG](https://play.google.com/store/apps/details?id=com.v2ray.ang&hl=en),。
 
 ![v2box介绍](https://v2box.pro/img/v2box-en-001.jpg)
 
@@ -22,6 +22,20 @@ v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexa
 - [网盘下载地址 1](https://pan1.mene.lol/s/k80SQ)
 
 
+
+## 机场推荐
+
+| 机场名称 | 价格 | 备注     |
+|------|----------|--------------|
+| [魔戒](https://www.mojie.me/#/register?code=BpCuERz0)    | 15元     | 130G不限时 |
+| [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f)    | 55元     | 600G不限时   |
+| [新谷歌](https://xingoogle0.cc/auth/register?code=in46IT)    | 20元半年     | 360G       |
+| [穿山甲](https://af001.affcsj.com/#/register?code=kfW7nuyP)    | 50元一年     | 每月30G   |
+| [闪电猫](https://webinv02.sc-aff.cc/auth/register?code=ZqlwT1UL)    | 98元一年     | 每月30G       |
+| [土拔鼠](https://tuboshu.io/auth/register?code=6ulsZW)    | 500元     | 5700G每年       |
+| [网际快车](https://wjkc66.vip?c=REZUOC)    | 7元     | 不限时间       |
+| [帕克云](https://jump.923ka.com/#login?code=Ax6eLJs9)    | 36元     | 不限时间       |
+| [直连](https://bnb.lat/buy/3)    | 37元一年     | 不限流量       |
 
 
 ## 安装
