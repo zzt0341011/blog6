@@ -1,5 +1,5 @@
 ## 欧易介绍
-
+网址：[www.okx.com](https://www.okx.com/cn/join/70251770)
 欧易，英文名：okx，是一家全球性的加密货币交易平台，该交易所由[徐明星](https://baike.baidu.com/item/%E5%BE%90%E6%98%8E%E6%98%9F/15897840)于2017年创办，欧易OKX是一家位于马耳他的加密货币交易所，截至2025年3月每日交易量为40亿美金，[全球排名第二](https://tokeninsight.com/zh/exchanges)，只要是支持加密货币的国家都支持okx，目前中国用户可以注册欧易交易所，但是在中国的各大应用商店，并没有欧易的应用下载，但是中国用户是可以使用欧易的，也可以在上面购买加密货币，可以使用微信，支付宝等支付工具。截至2024年12月5日，欧易的用户量比上一年增长了2倍，欧易钱包用户量增长了9倍。在这个平台上，用户可以通过使用加密货币来进行金融理财以及其他增值服务，包括购买理财产品，进行跨境支付等。
 
 ## 下载欧易
@@ -128,16 +128,15 @@
 
 | 机场名称 | 价格 | 备注     |
 |------|----------|--------------|
-| [魔戒](https://www.mojie.me/#/register?code=BpCuERz0)    | 15元     | 130G不限时 |
-| [农夫山泉](https://www.nfsq.us/#/register?code=i1fXTMYk)    | 15元     | 200G不限时       |
-| [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f)    | 55元     | 600G不限时   |
-| [矿泉水](https://5ldpe1hbmgj4ryv9.600mlt.cc/register?code=noYz548c)    | 10元     | 80G不限时   |
-| [新谷歌](https://xingoogle0.cc/auth/register?code=in46IT)    | 20元     | 360G半年       |
-| [闪电猫](https://webinv02.sc-aff.cc/auth/register?code=ZqlwT1UL)    | 98元     | 1年360G |
-| [土拔鼠](https://tuboshu.io/auth/register?code=6ulsZW)    | 500元     | 1年5700G |
-| [网际快车](https://wjkc66.vip?c=REZUOC)    | 7元     | 20G不限时       |
-| [牛逼](https://6.66jc.top/#/login?code=sT9kLfc6)    | 13元     | 200G不限时       |
-| [五毛](https://www.freebb.me/#/register?code=HNjWYnFT)    | 24元     | 1000G不限时       |
+| [农夫山泉](https://www.nfsq.us/#/register?code=i1fXTMYk)    | 15元    | 200G不限时    |
+| [魔戒](https://mojie.ws/#/register?code=BpCuERz0)    | 15元     | 130G不限时 |
+| [星轨](https://bd.srcloud.art/#/register?code=fvyGkr5j)    | 12元    | 60G不限时   |
+| [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8)    | 38元   | 100G不限时    |
+| [皮卡丘](https://pkhub.net/#/register?code=A6O9EIj0)    | 37元     | 200G不限时      |
+| [自由猫](https://us.freecat.cc/register?code=czdF7PXY)    | 50元   | 500G不限时   |
+| [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f)    | 55元     | 600G不限时 |
+| [牛逼](https://6666b.idsduf.com/#/login?code=sT9kLfc6)    | 13元     | 200G不限时   |
+| [五毛](https://www.freebb.me/#/register?code=HNjWYnFT)    | 24元     | 1000G不限时     |
 | [直连](https://bnb.lat/buy/3)    | 5usdt     | 1年不限量       |
 
 - leeulen60@gmail.com
