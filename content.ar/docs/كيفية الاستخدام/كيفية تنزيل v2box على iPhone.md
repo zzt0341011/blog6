@@ -34,17 +34,25 @@ https://id.ali-door.top/share/umoKGeJwOa
 
 ![shadowrocket11002.jpg](https://shadowrocket.ink/img/baobei10002.jpg)
 
-| مزود الخدمة | السعر | الملاحظات |
-|---|---|---|
-| [Nongfu Spring](https://www.nfsq.us/#/register?code=i1fXTMYk) | 2USDT | 200 جيجابايت بدون حد زمني |
-| [Star Orbit](https://bd.srcloud.art/#/register?code=fvyGkr5j) | 2USDT | 60 جيجابايت بدون حد زمني |
-| [Mojie](https://mojie.ws/#/register?code=BpCuERz0) | 2USDT | 130 جيجابايت بدون حد زمني |
-| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0) | 5USDT | 200 جيجابايت بدون حد زمني |
-| [Internet Express](https://wjkc66.vip?c=REZUOC) | 1USDT | 20 جيجابايت بدون حد زمني |
-| [Byte Dog](https://user.bytedog.icu/#/register?code=GXPuAhzt) | 3USDT | 80 جيجابايت بدون حد زمني |
-| [Free Cat](https://us.freecat.cc/register?code=czdF7PXY) | 7USDT | 500 جيجابايت بدون حد زمني |
-| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f) | 8USDT | 600 جيجابايت بدون حد زمني |
-| [Direct Connection](https://bnb.lat/buy/3) | 5USDT | بيانات غير محدودة لمدة سنة واحدة |
+
+
+* المزودون التاليون يتقاضون رسوماً بناءً على حجم البيانات المستهلكة، وتتوفر في مواقعهم شروحات التثبيت والاستخدام.
+* بعد شراء البيانات، لا يوجد حد زمني — يمكنك استخدامها حتى تنفد البيانات.
+
+| الاسم                                                                         | السعر    | البيانات | عدد العقد |
+| :---------------------------------------------------------------------------- | :------- | :------- | :-------- |
+| [Mojie](https://mojie.kim/register?aff=BpCuERz0)                              | 1 يوان   | 2G       | 48        |
+| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0)                         | 4.5 يوان | 10G      | 42        |
+| [NetExpress](https://wjkc66.vip?c=REZUOC)                                     | 7 يوان   | 20G      | 54        |
+| [Yifen](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK)                | 12 يوان  | 100G     | 40        |
+| [Niubi](https://6666b.idsduf.com/#/login?code=sT9kLfc6)                       | 13 يوان  | 200G     | 41        |
+| [Flying Rabbit](https://www.xn--9kq10e0y7h.site/index.html?register=TtwX5VXt) | 30 يوان  | 100G     | 80        |
+| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f)                | 55 يوان  | 600G     | 64        |
+| [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8)                        | 40 يوان  | 100G     | 70        |
+| [Qiansu Cat](https://tmsreta.top/#/register?code=mmgD0jY7)                    | 68 يوان  | 512G     | 46        |
+| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5)                     | 98 يوان  | 280G     | 140       |
+
+* [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
 
 
 * [الحصول على عقد v2box مجانية](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E8%8E%B7%E5%8F%96%E5%85%8D%E8%B4%B9v2box%E8%8A%82%E7%82%B9/)
