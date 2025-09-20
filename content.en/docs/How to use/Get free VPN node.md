@@ -10,7 +10,7 @@
 
 * If you need stable nodes, please purchase a subscription service
 
-* Node link: [https://v2box.pro/jiedian.txt](https://hiddify.me/jiedian.txt)
+* Node link: [https://v2box.pro/jiedian.txt](https://v2box.pro/jiedian.txt)
 
 ## Recommended Services
 
