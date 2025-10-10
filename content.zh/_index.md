@@ -47,7 +47,7 @@ v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexa
 ## 安装
 
 - 苹果手机[打开appstore](https://www.apple.com/app-store/)，登录[美国苹果id](https://bnb.lat/buy/2)，其他国家也可以，不能是中国id,因为中国地区，没有v2box这个软件
-- 如果没有美国id，点击这里，[苹果手机如何下载v2box](https://shadowrocket.ink/zh/docs/example/shadowrocket%E5%85%8D%E8%B4%B9%E5%85%B1%E4%BA%AB%E8%B4%A6%E5%8F%B7/)
+- 如果没有美国id，点击这里，[苹果手机如何下载v2box](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E5%A6%82%E4%BD%95%E4%B8%8B%E8%BD%BDv2box/)
 - 然后搜索，**v2box**这软件
 
 - 点击小云朵安装软件，打开软件以后软件界面如下
@@ -60,7 +60,7 @@ v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexa
 - 以飞鸟云为例，[打开飞鸟云官方网站](https://x2.344222.cc/#/register?code=GpIqYOb5)
 - 输入自己的邮箱，比如[QQ邮箱](https://mail.qq.com/)，[163邮箱](https://mail.163.com/)，[126邮箱](https://mail.126.com/)、[outlook](https://outlook.com/)都可以
 
-![v2box-feiniao1.jpg](../../../_resources/v2box-feiniao1.jpg)
+![v2box-feiniao1.jpg](../../../_resources/v2box-feiniao1-1.jpg)
 
 
 
@@ -73,7 +73,7 @@ v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexa
 - 10元/200G，不限时间
 - 15元/400G，不限时间
 - 40元/1200G，不限时间
-![v2box-feiniao3.jpg](../../../_resources/v2box-feiniao3.jpg)
+![v2box-feiniao3.jpg](../../../_resources/v2box-feiniao3-1.jpg)
 
 
 
@@ -83,18 +83,18 @@ v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexa
 - 点击，一键订阅
 - 点击，复制订阅
 
-![v2box-feiniao4.jpg](../../../_resources/v2box-feiniao4.jpg)
+![v2box-feiniao4.jpg](../../../_resources/v2box-feiniao4-1.jpg)
 
 
 
 - 打开v2box软件，点击配置--加号--添加配置--粘贴url--填写备注
 
-![v2box-feiniao5.jpg](../../../_resources/v2box-feiniao5.jpg)
+![v2box-feiniao5.jpg](../../../_resources/v2box-feiniao5-1.jpg)
 
 - 可以看到，软件导入了很多节点，点击连接，即可启动软件
 
 
-![v2box-feiniao6.jpg](../../../_resources/v2box-feiniao6.jpg)
+![v2box-feiniao6.jpg](../../../_resources/v2box-feiniao6-1.jpg)
 
 
 
