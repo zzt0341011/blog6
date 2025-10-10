@@ -12,21 +12,23 @@
 
 ## 机场推荐
 
-* 以下机场按照流量付费，网站里有软件的使用和安装教程
-* 购买流量以后，不限制时间，流量用完为止
+* 以下机场提供免费流量，网站里有软件的使用和安装教程
+* 使用邮箱注册以后，即可导入v2box进行使用
 
-| 名 称 | 价 格 | 流 量 | 节点数 |
-| :--- | :--- | :--- | :--- |
-| [魔戒](https://mojie.kim/register?aff=BpCuERz0) | 1元 | 2G | 48个 |
-| [皮卡丘](https://pkhub.net/#/register?code=A6O9EIj0) | 4.5元 | 10G | 42个 |
-| [网际快车](https://wjkc66.vip?c=REZUOC) | 7元 | 20G | 54个 |
-| [一分](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12元 | 100G | 40个 |
-| [牛逼](https://6666b.idsduf.com/#/login?code=sT9kLfc6) | 13元 | 200G | 41个 |
-| [飞兔](https://www.xn--9kq10e0y7h.site/index.html?register=TtwX5VXt) | 30元 | 100G | 80个 |
-| [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f) | 55元 | 600G | 64个 |
-| [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8) | 40元 | 100G | 70个 |
-| [千速猫](https://tmsreta.top/#/register?code=mmgD0jY7) | 68元 | 512G | 46个 |
-| [奈云](https://www.v2ny.me?path=register&code=05XjPGu5) | 98元 | 280G | 140个 |
+| 名称 | 免费流量 | 有效期 |
+|---|---|---|
+| [百变](https://bbxy.xn--cesw6hd3s99f.com/auth/register?code=uscB) | 5G | 永久 |
+| [新谷歌](https://qingse001.cc/#/register?code=Hw9HyaLY) | 1G | 7天 |
+| [贝雪](https://besnow.me/index.php#/register?code=3K6CuYQG) | 30G | 7天 |
+| [anyway](https://www.anyway.best/#/register?code=0gfsYasj) | 1G | 1天 |
+| [狗狗](https://down.dginv.click/#/register?code=ZASVvaXN) | 1G | 3天 |
+| [番茄](https://fqhy.xyz/) | 5G | 1天 |
+| [兔子](https://xn--aahqobiuz947-1s0y.xn--54qt46au9eooa.com/index.php#/register?code=8m21XQdd) | 3G | 1天 |
+| [spendy](https://cloud.speedypro.xyz/#/register?code=RTSPWuvE) | 10G | 7天 |
+| [flybit](https://flybit.vip/#/register?code=KJiq4vYM) | 2G | 2天 |
+| [奈云](https://www.v2ny.me?path=register&code=05XjPGu5) | 6G | 2天 |
+| [云霄](https://cpdd.one/?r=106143) | 1G | 永久 |
+| [99吧](https://99vpn.bar/#/register?code=z6wLtsdW) | 1G | 1天 |
 
 - leeulen60@gmail.com
 - [如何使用USDT进行付款？](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)
