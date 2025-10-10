@@ -42,7 +42,7 @@ v2box是一个多平台的网络代理工具，支持多种协议，包括在ios
 
 - 按照下图的操作步骤操作即可
 
-![v2box-appstore1.jpg](../../../_resources/v2box-appstore1.jpg)
+![v2box-appstore1.jpg](https://v2box.pro/img/v2box-appstore1.jpg)
 
 ## 机场推荐
 
