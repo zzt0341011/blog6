@@ -60,6 +60,6 @@ v2box是一个多平台的网络代理工具，支持多种协议，包括在ios
 | [冲上云霄](https://cpdd.one/?r=106143) | 12元 | 100G | 55个 |
 | [矿泉水](https://a9.600mlt.cc/#/register?code=pSnvLvyA) | 70元 | 600G | 44个 |
 | [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f) | 55元 | 600G | 61个 |
-| [飞鸟](https://x2.344222.cc/#/register?code=GpIqYOb5) | 40元 | 1200G | 38个 ||
+| [飞鸟](https://feiniaoyun.xyz/#/register?code=GpIqYOb5) | 40元 | 1200G | 38个 ||
 
 - [获取免费v2box节点](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E8%8E%B7%E5%8F%96%E5%85%8D%E8%B4%B9v2box%E8%8A%82%E7%82%B9/)

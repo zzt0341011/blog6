@@ -39,7 +39,8 @@ v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexa
 | [冲上云霄](https://cpdd.one/?r=106143) | 12元 | 100G | 55个 |
 | [矿泉水](https://a9.600mlt.cc/#/register?code=pSnvLvyA) | 70元 | 600G | 44个 |
 | [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f) | 55元 | 600G | 61个 |
-| [飞鸟](https://x2.344222.cc/#/register?code=GpIqYOb5) | 40元 | 1200G | 38个 |
+| [自由猫](https://us.freecat.cc/register?code=czdF7PXY) | 50元 | 500G | 90个 |
+| [飞鸟](https://feiniaoyun.xyz/#/register?code=GpIqYOb5) | 40元 | 1200G | 38个 |
 
 - leeulen60@gmail.com
 
@@ -57,7 +58,7 @@ v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexa
 
 ## v2box购买节点
 
-- 以飞鸟云为例，[打开飞鸟云官方网站](https://x2.344222.cc/#/register?code=GpIqYOb5)
+- 以飞鸟云为例，[打开自由猫官方网站](https://us.freecat.cc/register?code=czdF7PXY)
 - 输入自己的邮箱，比如[QQ邮箱](https://mail.qq.com/)，[163邮箱](https://mail.163.com/)，[126邮箱](https://mail.126.com/)、[outlook](https://outlook.com/)都可以
 
 ![v2box-feiniao1.jpg](https://v2box.pro/img/v2box-feiniao1.jpg)
@@ -68,25 +69,20 @@ v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexa
 - 然后选择纯流量，因为不限制时间，所以更加划算
 - 当然也可以按月购买
 - 套餐有：
-- 12元/年，每月流量50G
-- 24元/年，每月流量100G
-- 10元/200G，不限时间
-- 15元/400G，不限时间
-- 40元/1200G，不限时间
+- 6元/月，每月流量50G
+- 9元/年，每月流量100G
+- 15元/月，每月流量200G
+- 50元/500G，不限时间
+- 88元/1000G，不限时间
+
 ![v2box-feiniao3.jpg](https://v2box.pro/img/v2box-feiniao3.jpg)
 
 
 
 
-
+- 付款方式可以选择微信支付宝和usdt
 - 付款成功以后，点击右上角，仪表盘
-- 点击，一键订阅
 - 点击，复制订阅
-
-![v2box-feiniao4.jpg](https://v2box.pro/img/v2box-feiniao4.jpg)
-
-
-
 - 打开v2box软件，点击配置--加号--添加配置--粘贴url--填写备注
 
 ![v2box-feiniao5.jpg](https://v2box.pro/img/v2box-feiniao5.jpg)
