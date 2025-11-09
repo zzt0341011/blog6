@@ -13,7 +13,7 @@ type: docs
 - 上图是v2box在mac苹果电脑上的安装展示
 
 v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box&hl=en_US)和苹果系统，最近几个月， v2box在同类软件中脱颖而出，比如它支持苹果用户，并且不收费，不像[shadowrocke](https://apps.apple.com/us/app/shadowrocket/id932747118)t还要收费2.99美金，还有shash这么软件虽然好用，但是，下载要收费，v2box就解决了这个问题，免费下载，使用简单，安全没有病毒。
-同时，v2box也支持很多的网络代理协议，比如vmess、 vless、shadorocks、ssh、https、reality，Trojan，Socks,wireguard等协议。
+同时，v2box也支持很多的网络代理协议，比如vmess、 [vless](https://vless.app/zh)、shadowsocks、ssh、https、reality，Trojan，Socks,wireguard等协议。
 
 ## 下载
 
@@ -30,12 +30,14 @@ v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexa
 
 | 名 称 | 价 格 | 流 量 | 节点数 |
 | :--- | :--- | :--- | :--- |
-| [魔戒](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0) | 15元 | 130G | 48个 |
-| [农夫山泉](https://www.nfsq.us/#/register?code=RaUmorb2) | 15元 | 200G | 30个 |
+| [魔戒](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0) | 1元 | 2G | 48个 |
 | [皮卡丘](https://pkhub.net/#/register?code=A6O9EIj0) | 4.5元 | 10G | 42个 |
-| [网际快车](https://快车.com?c=REZUOC) | 7元 | 20G | 50个 |
+| [网际快车](https://wjkc66.vip?c=REZUOC) | 7元 | 20G | 54个 |
+| [光速](https://www.gscloud.sbs/#/register?code=5xbpe5wB) | 8元 | 100G | 42个 |
+| [顶级机场](https://xn--mes358a9urctx.com/#/register?code=bnWsDzhG) | 12元 | 200G | 31个 |
 | [一分](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12元 | 100G | 53个 |
 | [牛逼](https://6.66jc.top/#/login?code=sT9kLfc6) | 13元 | 200G | 40个 |
+| [农夫山泉](https://07.nfsq.us/#/register?code=i1fXTMYk)    | 15元   | 200G |32个|
 | [冲上云霄](https://cpdd.one/?r=106143) | 50元 | 500G | 60个 |
 | [矿泉水](https://a9.600mlt.cc/#/register?code=pSnvLvyA) | 70元 | 600G | 44个 |
 | [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f) | 55元 | 600G | 61个 |

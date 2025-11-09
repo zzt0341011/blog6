@@ -12,7 +12,7 @@ type: docs
 
 - الصورة أعلاه تعرض تثبيت v2box على جهاز كمبيوتر ماك من أبل.
 
-يدعم v2box حالياً أنظمة [أندرويد](https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box&hl=en_US) وiOS، وخلال الأشهر الأخيرة تميز عن البرامج المماثلة لأنه يدعم مستخدمي أبل مجاناً، على عكس [shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118) الذي يكلف 2.99 دولار أمريكي، أو برامج أخرى جيدة مثل stash لكنها مدفوعة. v2box يحل هذه المشكلة: تحميل مجاني، سهل الاستخدام، آمن وخالٍ من الفيروسات. كما يدعم العديد من بروتوكولات الوكيل مثل vmess، vless، shadowsocks، ssh، https، reality، Trojan، Socks، و wireguard.
+يدعم v2box حالياً أنظمة [أندرويد](https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box&hl=en_US) وiOS، وخلال الأشهر الأخيرة تميز عن البرامج المماثلة لأنه يدعم مستخدمي أبل مجاناً، على عكس [shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118) الذي يكلف 2.99 دولار أمريكي، أو برامج أخرى جيدة مثل stash لكنها مدفوعة. v2box يحل هذه المشكلة: تحميل مجاني، سهل الاستخدام، آمن وخالٍ من الفيروسات. كما يدعم العديد من بروتوكولات الوكيل مثل vmess، [vless](https://vless.app)، shadowsocks، ssh، https، reality، Trojan، Socks، و wireguard.
 
 ## التحميل
 
