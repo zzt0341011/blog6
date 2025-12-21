@@ -80,7 +80,7 @@ Since OKX cannot be directly downloaded in mainland China, an external network c
 
 | Name                                                                          | Price   | Data | Number of Nodes |
 | :---------------------------------------------------------------------------- | :------ | :--- | :-------------- |
-| [Mojie](https://mojie.kim/register?aff=BpCuERz0)                              | 1 RMB   | 2G   | 48              |
+| [Mojie](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0)                              | 1 RMB   | 2G   | 48              |
 | [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0)                         | 4.5 RMB | 10G  | 42              |
 | [NetExpress](https://wjkc66.vip?c=REZUOC)                                     | 7 RMB   | 20G  | 54              |
 | [Yifen](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK)                | 12 RMB  | 100G | 40              |

@@ -57,7 +57,7 @@ v2box是一个多平台的网络代理工具，支持多种协议，包括在ios
 | [网际快车](https://快车.com?c=REZUOC) | 7元 | 20G | 50个 |
 | [一分](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12元 | 100G | 53个 |
 | [牛逼](https://6.66jc.top/#/login?code=sT9kLfc6) | 13元 | 200G | 40个 |
-| [冲上云霄](https://cpdd.one/?r=106143) | 12元 | 100G | 55个 |
+| [冲上云霄](https://cpdd.one/?r=106143) | 50元 | 500G | 60个 |
 | [矿泉水](https://a9.600mlt.cc/#/register?code=pSnvLvyA) | 70元 | 600G | 44个 |
 | [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f) | 55元 | 600G | 61个 |
 | [飞鸟](https://feiniaoyun.xyz/#/register?code=GpIqYOb5) | 40元 | 1200G | 38个 ||
