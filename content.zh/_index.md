@@ -65,39 +65,36 @@ v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexa
 
 ## v2box购买节点
 
-- 以飞鸟云为例，[打开自由猫官方网站](https://us.freecat.cc/register?code=czdF7PXY)
+- 以农夫山泉机场为例，[打开农夫山泉官方网站](https://www.nfsq.us/#/register?code=RaUmorb2)
+- 这个机场已经稳定运行了3年，拥有不限时间的套餐，15元200G，非常划算
 - 输入自己的邮箱，比如[QQ邮箱](https://mail.qq.com/)，[163邮箱](https://mail.163.com/)，[126邮箱](https://mail.126.com/)、[outlook](https://outlook.com/)都可以
 
-![v2box-feiniao1.jpg](https://v2box.pro/img/v2box-feiniao1.jpg)
+![v2box-nongfu001.jpg](https://v2box.pro/img/v2box-nongfu001.jpg)
 
 
 
 - 注册成功以后，点击左上角购买订阅
-- 然后选择纯流量，因为不限制时间，所以更加划算
-- 当然也可以按月购买
-- 套餐有：
-- 6元/月，每月流量50G
-- 9元/年，每月流量100G
-- 15元/月，每月流量200G
-- 50元/500G，不限时间
-- 88元/1000G，不限时间
+- 然后选择纯流量，因为不限制时间，所以更加划算，15元200G套餐
 
-![v2box-feiniao3.jpg](https://v2box.pro/img/v2box-feiniao3.jpg)
+
+![v2box-nongfu002.jpg](https://v2box.pro/img/v2box-nongfu002.jpg)
 
 
 
 
-- 付款方式可以选择微信支付宝和usdt
+
+
+- 付款方式可以选择微信支付宝
 - 付款成功以后，点击右上角，仪表盘
-- 点击，复制订阅
+- 点击，一键订阅，复制订阅
 - 打开v2box软件，点击配置--加号--添加配置--粘贴url--填写备注
 
-![v2box-feiniao5.jpg](https://v2box.pro/img/v2box-feiniao5.jpg)
+![v2box-nongfu004.jpg](https://v2box.pro/img/v2box-nongfu004.jpg)
 
 - 可以看到，软件导入了很多节点，点击连接，即可启动软件
 
 
-![v2box-feiniao6.jpg](https://v2box.pro/img/v2box-feiniao6.jpg)
+![v2box-nongfu00.jpg](https://v2box.pro/img/v2box-nongfu00.jpg)
 
 
 

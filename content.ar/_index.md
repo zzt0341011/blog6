@@ -6,75 +6,90 @@ type: docs
 * * *
 ## مقدمة عن v2box
 
-[v2box](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690) هو برنامج وكيل VPN متقدم، يتيح الاتصال الآمن والسلس بالإنترنت عبر بروتوكولات الوكيل، مما يزيد من أمان تجربة التصفح والاتصال. يشبه برامج أخرى مثل [hiddify](https://hiddify.me/zh)، [karing](https://karing.biz/zh)، [mahsang](https://mahsang.pro)، [nekobox](https://nekobox.info/zh)، [flclash](https://flclash.xyz/zh)، surge، stash، [shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118)، [v2rayNG](https://play.google.com/store/apps/details?id=com.v2ray.ang&hl=en).
+[v2box](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690) هو تطبيق VPN وبروكسي متقدم، يوفّر اتصالًا آمنًا وسلسًا بالإنترنت من خلال تقنيات البروكسي، مما يعزّز الأمان وتجربة التصفح. وهو مشابه لتطبيقات مثل [hiddify](https://hiddify.me/zh)، [karing](https://karing.biz/zh)، [mahsang](https://mahsang.pro)، [nekobox](https://nekobox.info/zh)، [flclash](https://flclash.xyz/zh)، وSurge وStash و[shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118) و[v2rayNG](https://play.google.com/store/apps/details?id=com.v2ray.ang&hl=en).
 
-![مقدمة v2box](https://v2box.pro/img/v2box-en-001.jpg)
+![v2box Introduction](https://v2box.pro/img/v2box-en-001.jpg)
 
-- الصورة أعلاه تعرض تثبيت v2box على جهاز كمبيوتر ماك من أبل.
+- الصورة أعلاه تُظهر تثبيت وتشغيل v2box على جهاز ماك (Apple).
 
-يدعم v2box حالياً أنظمة [أندرويد](https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box&hl=en_US) وiOS، وخلال الأشهر الأخيرة تميز عن البرامج المماثلة لأنه يدعم مستخدمي أبل مجاناً، على عكس [shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118) الذي يكلف 2.99 دولار أمريكي، أو برامج أخرى جيدة مثل stash لكنها مدفوعة. v2box يحل هذه المشكلة: تحميل مجاني، سهل الاستخدام، آمن وخالٍ من الفيروسات. كما يدعم العديد من بروتوكولات الوكيل مثل vmess، [vless](https://vless.app)، shadowsocks، ssh، https، reality، Trojan، Socks، و wireguard.
+حاليًا، يدعم v2box نظامي [Android](https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box&hl=en_US) وApple. وخلال الأشهر الأخيرة برز v2box بين التطبيقات المماثلة، إذ يدعم مستخدمي Apple وهو مجاني بالكامل، بخلاف [shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118) الذي يبلغ سعره 2.99 دولار. بعض التطبيقات الأخرى مثل Stash قوية لكنها تتطلب الدفع للتنزيل. يحل v2box هذه المشكلة من خلال توفير تنزيل مجاني، وسهولة في الاستخدام، وأمان عالٍ، وخلوّه من الفيروسات.
+
+كما يدعم v2box العديد من بروتوكولات البروكسي الشبكية، بما في ذلك vmess و[vless](https://vless.app/zh) وshadowsocks وSSH وHTTPS وReality وTrojan وSOCKS وWireGuard وغيرها.
 
 ## التحميل
 
-- [تحميل v2box من Google Play](https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box&hl=en_US)
-- [تحميل v2box من Apple Store](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690)
-- [رابط تحميل من السحابة 1](https://pan1.mene.lol/s/k80SQ)
+- [تحميل v2box عبر Google Play](https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box&hl=en_US)
+- [تحميل v2box عبر Apple Store](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690)
+- [رابط التحميل من التخزين السحابي 1](https://pan1.mene.lol/s/k80SQ)
 
+## توصيات «المطارات»
 
+* تعمل «المطارات» التالية بنظام الدفع حسب استهلاك البيانات، وتوفّر مواقعها شروحات الاستخدام والتثبيت.
+* بعد شراء البيانات لا يوجد حد زمني، وتبقى صالحة حتى تنفد.
+* إذا تعذّر الوصول إلى الموقع فهذا يعني أنه محجوب؛ يُرجى اختيار موقع آخر.
 
-## الخدمات الموصى بها
+| الاسم | السعر | البيانات | عدد العقد |
+| :--- | :--- | :--- | :--- |
+| [مطار أمريكا الشمالية](https://www.northamericanairport-official-mirror.shop/#/register?code=j2rr2X4T) | 10 يوان | 1000G | 35 |
+| [يوان واحد (ترانزيت)](https://yyzz.ink/#/register?code=mqini9Q0) | 12 يوان | سنة واحدة | 40 |
+| [996 كلاود](https://dash.996cloud.top/#/register?code=WO0oVqnE) | 12 يوان | سنة واحدة | 42 |
+| [قرش واحد](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12 يوان | 100G | 40 |
+| [Niubi](https://6.66jc.top/#/login?code=sT9kLfc6) | 14 يوان | 200G | 41 |
+| [Mojie](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0) | 15 يوان | 130G | 48 |
+| [Speedy](https://cloud.speedypro.xyz/#/register?code=RTSPWuvE) | 15 يوان | 100G | 42 |
+| [Nongfu Spring](https://www.nfsq.us/#/register?code=i1fXTMYk) | 15 يوان | 200G | 32 |
+| [NetExpress](https://wjkc66.vip?c=REZUOC) | 16 يوان | 100G | 54 |
+| [مطار خاسر](https://www.xn--mes358aby2apfg.site/register?code=OufF6cCL) | 19 يوان | 1000G | 37 |
+| [Kitty](https://kitty.su/#/register?code=FodKng1b) | 24 يوان | سنة واحدة | 42 |
+| [Yuyun Airport](https://cloudfisher.net/web/#/login?code=NatdlqpR) | 38 يوان | 200G | 32 |
+| [Ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8) | 40 يوان | 100G | 70 |
+| [سعر ممتاز](https://cshjc.shop/register?code=GadIbTHc) | 51 يوان | 666G | 40 |
+| [Baobei Cloud](https://web1.bby004.com/#/register?code=WRvmmqIu) | 55 يوان | 600G | 64 |
+| [Qiansu Cat](https://tmsreta.top/#/register?code=mmgD0jY7) | 68 يوان | 512G | 46 |
+| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5) | 98 يوان | 280G | 140 |
 
-* المزودون التاليون يتقاضون رسوماً بناءً على حجم البيانات المستهلكة، وتتوفر في مواقعهم شروحات التثبيت والاستخدام.
-* بعد شراء البيانات، لا يوجد حد زمني — يمكنك استخدامها حتى تنفد البيانات.
-
-| الاسم                                                                         | السعر    | البيانات | عدد العقد |
-| :---------------------------------------------------------------------------- | :------- | :------- | :-------- |
-| [Mojie](https://mojie.kim/register?aff=BpCuERz0)                              | 1 يوان   | 2G       | 48        |
-| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0)                         | 4.5 يوان | 10G      | 42        |
-| [NetExpress](https://wjkc66.vip?c=REZUOC)                                     | 7 يوان   | 20G      | 54        |
-| [Yifen](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK)                | 12 يوان  | 100G     | 40        |
-| [Niubi](https://6666b.idsduf.com/#/login?code=sT9kLfc6)                       | 13 يوان  | 200G     | 41        |
-| [Flying Rabbit](https://www.xn--9kq10e0y7h.site/index.html?register=TtwX5VXt) | 30 يوان  | 100G     | 80        |
-| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f)                | 55 يوان  | 600G     | 64        |
-| [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8)                        | 40 يوان  | 100G     | 70        |
-| [Qiansu Cat](https://tmsreta.top/#/register?code=mmgD0jY7)                    | 68 يوان  | 512G     | 46        |
-| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5)                     | 98 يوان  | 280G     | 140       |
-
-* [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
-
-
+- leeulen60@gmail.com
 
 ## التثبيت
 
-- على أجهزة أبل [افتح متجر App Store](https://www.apple.com/app-store/)، وسجل الدخول باستخدام [معرّف أبل أمريكي](https://bnb.lat/buy/2) أو من أي بلد آخر (ليس الصين، لأن التطبيق غير متوفر هناك).
-- ابحث عن **v2box** في المتجر.
-- اضغط على أيقونة السحابة لتنزيل التطبيق، وبعد فتحه ستظهر الواجهة كما يلي:
+- على iPhone، [افتح App Store](https://www.apple.com/app-store/) وسجّل الدخول باستخدام [حساب Apple أمريكي](https://bnb.lat/buy/2). يمكن أيضًا استخدام حسابات من دول أخرى، ولكن يجب ألا يكون الحساب صينيًا لأن v2box غير متوفر في متجر الصين.
+- إذا لم يكن لديك حساب Apple أمريكي، اضغط هنا: [كيفية تحميل v2box على iPhone](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E5%A6%82%E4%BD%95%E4%B8%8B%E8%BD%BDv2box/)
+- ثم ابحث عن **v2box**.
 
-![مقدمة v2box](https://v2box.pro/img/v2box-en-002.jpg)
+- اضغط على أيقونة السحابة لتثبيت التطبيق. بعد فتحه ستكون الواجهة كما يلي:
 
-## استيراد عقد VPN في v2box
+![v2box Interface](https://v2box.pro/img/v2box-en-002.jpg)
 
-- اضغط على "الإعدادات" في أسفل التطبيق، ثم على أيقونة QR في أعلى اليسار.
+## شراء العقد لـ v2box
 
-![مقدمة v2box](https://v2box.pro/img/v2box-en-003.jpg)
+- على سبيل المثال، مطار Nongfu Spring: [افتح الموقع الرسمي لـ Nongfu Spring](https://www.nfsq.us/#/register?code=RaUmorb2)
+- يعمل هذا المطار بشكل مستقر منذ 3 سنوات ويوفّر باقات بدون حد زمني. باقة 15 يوان / 200G ذات قيمة ممتازة.
+- أدخل بريدك الإلكتروني، مثل [QQ Mail](https://mail.qq.com/) أو [163 Mail](https://mail.163.com/) أو [126 Mail](https://mail.126.com/) أو [Outlook](https://outlook.com/).
 
-- سيقوم التطبيق بفتح الكاميرا لمسح رمز QR أدناه لاستيراد العقدة.
+![v2box-nongfu001.jpg](https://v2box.pro/img/v2box-nongfu001.jpg)
 
-![مقدمة v2box](https://v2box.pro/img/v2box-en-007.jpg)
+- بعد إتمام التسجيل، اضغط على **شراء الاشتراك** في الزاوية العلوية اليسرى.
+- ثم اختر **البيانات فقط**، لأنه لا يوجد حد زمني وهو خيار أوفر. اختر باقة 15 يوان / 200G.
 
-- بعد ذلك سترى أنه تم استيراد العقدة بنجاح.
+![v2box-nongfu002.jpg](https://v2box.pro/img/v2box-nongfu002.jpg)
 
-![مقدمة v2box](https://v2box.pro/img/v2box-en-006.jpg)
+- تتوفر وسائل الدفع عبر WeChat Pay وAlipay.
+- بعد نجاح الدفع، اضغط على **لوحة التحكم** في الزاوية العلوية اليمنى.
+- اضغط على **اشتراك بنقرة واحدة** وانسخ رابط الاشتراك.
+- افتح تطبيق v2box، ثم اضغط **الإعدادات → علامة زائد (+) → إضافة إعداد → لصق الرابط → كتابة ملاحظة**.
 
-- اضغط على العقدة المستوردة وحرك زر الاتصال للاتصال بالإنترنت.
-- هذه العقدة تنقطع كل نصف ساعة.
+![v2box-nongfu004.jpg](https://v2box.pro/img/v2box-nongfu004.jpg)
 
-![مقدمة v2box](https://v2box.pro/img/v2box-en-008.jpg)
+- سترى أنه تم استيراد العديد من العقد. اضغط **اتصال** لبدء الاستخدام.
 
-## للحصول على عقد VPN أكثر استقراراً
-1. السعر: 10 USDT سنوياً، تشمل عقد في الولايات المتحدة، فرنسا، المملكة المتحدة، ألمانيا، بلغاريا، سنغافورة، اليابان، بولندا وغيرها.
-2. عنوان الدفع: 0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b — الشبكة: Arbitrum One
-3. التقط صورة لصفحة الدفع الناجح وأرسلها عبر البريد إلى: leeulen60@gmail.com
-4. بعد استلام البريد، سأرسل لك عقد VPN.
+![v2box-nongfu00.jpg](https://v2box.pro/img/v2box-nongfu00.jpg)
+
+## استخدام عقد VPN أكثر استقرارًا
+
+1. السعر: 10 USDT سنويًا، ويشمل عقدًا في الولايات المتحدة وفرنسا والمملكة المتحدة وألمانيا وبلغاريا وسنغافورة واليابان وبولندا وغيرها.
+2. عنوان الدفع: `0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b`  
+   الشبكة: Arbitrum One
+3. التقط صورة لصفحة نجاح الدفع وأرسلها عبر البريد الإلكتروني إلى: leeulen60@gmail.com
+4. بعد استلام البريد، سأرسل لك عقد الـ VPN.
 
 ## [دليل الدفع بـ USDT عبر OKX](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)
