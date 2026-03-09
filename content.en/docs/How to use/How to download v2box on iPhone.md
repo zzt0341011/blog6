@@ -37,18 +37,19 @@ https://id.ali-door.top/share/umoKGeJwOa
 * The following providers charge based on data usage, and their websites include tutorials on installation and usage.
 * After purchasing data, there’s no time limit — you can use it until the data runs out.
 
-| Name                                                                          | Price   | Data | Number of Nodes |
-| :---------------------------------------------------------------------------- | :------ | :--- | :-------------- |
-| [Mojie](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0)                              | 1 RMB   | 2G   | 48              |
-| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0)                         | 4.5 RMB | 10G  | 42              |
-| [NetExpress](https://wjkc66.vip?c=REZUOC)                                     | 7 RMB   | 20G  | 54              |
-| [Yifen](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK)                | 12 RMB  | 100G | 40              |
-| [Niubi](https://6666b.idsduf.com/#/login?code=sT9kLfc6)                       | 13 RMB  | 200G | 41              |
-| [Flying Rabbit](https://www.xn--9kq10e0y7h.site/index.html?register=TtwX5VXt) | 30 RMB  | 100G | 80              |
-| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f)                | 55 RMB  | 600G | 64              |
-| [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8)                        | 40 RMB  | 100G | 70              |
-| [Qiansu Cat](https://tmsreta.top/#/register?code=mmgD0jY7)                    | 68 RMB  | 512G | 46              |
-| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5)                     | 98 RMB  | 280G | 140             |
+| Name | Price | Data | Nodes |
+| --- | --- | --- | --- |
+| [One Cent](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12 CNY | 100G | 30 |
+| [Niubi (Awesome)](https://1.jnk.ink/LYet7x) | 14 CNY | 200G | 31 |
+| [Nongfu Spring](https://1.jnk.ink/i1fXTMYk) | 15 CNY | 200G | 40 |
+| [Magic Ring (Lord of the Rings)](https://1.jnk.ink/L4q20S) | 15 CNY | 130G | 48 |
+| [speedy](https://cloud.speedypro.xyz/#/register?code=RTSPWuvE) | 15 CNY | 100G | 42 |
+| [FlashGet (Internet Express)](https://wjkc66.vip?c=REZUOC) | 16 CNY | 100G | 54 |
+| [Loss-Making Airport](https://www.xn--mes358aby2apfg.site/register?code=OufF6cCL) | 19 CNY | 1000G | 37 |
+| [Flying Rabbit](https://www.xn--9kq10e0y7h.site/index.html?register=TtwX5VXt) | 30 CNY | 100G | 80 |
+| [Baby Cloud](https://1.jnk.ink/xxPwfy) | 55 CNY | 600G | 64 |
+| [Speedy Cat](https://tmsreta.top/#/register?code=mmgD0jY7) | 68 CNY | 512G | 46 |
+| [Free Cat](https://us.freecat.cc/register?code=czdF7PXY) | 50 CNY | 500G | 90 |
 
 * [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
 

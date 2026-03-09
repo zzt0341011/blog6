@@ -51,15 +51,16 @@ v2box是一个多平台的网络代理工具，支持多种协议，包括在ios
 
 | 名 称 | 价 格 | 流 量 | 节点数 |
 | :--- | :--- | :--- | :--- |
-| [魔戒](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0) | 15元 | 130G | 48个 |
-| [农夫山泉](https://www.nfsq.us/#/register?code=RaUmorb2) | 15元 | 200G | 30个 |
-| [皮卡丘](https://pkhub.net/#/register?code=A6O9EIj0) | 4.5元 | 10G | 42个 |
-| [网际快车](https://快车.com?c=REZUOC) | 7元 | 20G | 50个 |
-| [一分](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12元 | 100G | 53个 |
-| [牛逼](https://6.66jc.top/#/login?code=sT9kLfc6) | 13元 | 200G | 40个 |
-| [冲上云霄](https://cpdd.one/?r=106143) | 50元 | 500G | 60个 |
-| [矿泉水](https://a9.600mlt.cc/#/register?code=pSnvLvyA) | 70元 | 600G | 44个 |
-| [宝贝云](https://web1.bby011.com/#/register?code=8xTTMr2f) | 55元 | 600G | 61个 |
-| [飞鸟](https://feiniaoyun.xyz/#/register?code=GpIqYOb5) | 40元 | 1200G | 38个 ||
+| [一分](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12元 | 100G | 30个 |
+| [牛逼](https://1.jnk.ink/LYet7x) | 14元 | 200G | 31个 |
+| [农夫山泉](https://1.jnk.ink/i1fXTMYk)    | 15元   | 200G |40个|
+| [魔戒](https://1.jnk.ink/L4q20S) | 15元 | 130G | 48个 |
+| [speedy](https://cloud.speedypro.xyz/#/register?code=RTSPWuvE) | 15元 | 100G | 42个 |
+| [网际快车](https://wjkc66.vip?c=REZUOC) | 16元 | 100G | 54个 |
+| [赔钱机场](https://www.xn--mes358aby2apfg.site/register?code=OufF6cCL) | 19元 | 1000G | 37个 |
+| [飞兔](https://www.xn--9kq10e0y7h.site/index.html?register=TtwX5VXt) | 30元 | 100G | 80个 |
+| [宝贝云](https://1.jnk.ink/xxPwfy) | 55元 | 600G | 64个 |
+| [千速猫](https://tmsreta.top/#/register?code=mmgD0jY7) | 68元 | 512G | 46个 |
+| [自由猫](https://us.freecat.cc/register?code=czdF7PXY) | 50元 | 500G | 90个 |
 
 - [获取免费v2box节点](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E8%8E%B7%E5%8F%96%E5%85%8D%E8%B4%B9v2box%E8%8A%82%E7%82%B9/)

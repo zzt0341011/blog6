@@ -29,24 +29,18 @@ type: docs
 * Если сайт недоступен, значит он заблокирован — просто выберите другой.
 
 | Название | Цена | Трафик | Кол-во узлов |
-| :--- | :--- | :--- | :--- |
-| [Североамериканский аэропорт](https://www.northamericanairport-official-mirror.shop/#/register?code=j2rr2X4T) | 10 CNY | 1000G | 35 |
-| [Один юань (транзит)](https://yyzz.ink/#/register?code=mqini9Q0) | 12 CNY | 1 год | 40 |
-| [996 Cloud](https://dash.996cloud.top/#/register?code=WO0oVqnE) | 12 CNY | 1 год | 42 |
-| [Одна копейка](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12 CNY | 100G | 40 |
-| [Niubi](https://6.66jc.top/#/login?code=sT9kLfc6) | 14 CNY | 200G | 41 |
-| [Mojie](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0) | 15 CNY | 130G | 48 |
-| [Speedy](https://cloud.speedypro.xyz/#/register?code=RTSPWuvE) | 15 CNY | 100G | 42 |
-| [Nongfu Spring](https://www.nfsq.us/#/register?code=i1fXTMYk) | 15 CNY | 200G | 32 |
-| [NetExpress](https://wjkc66.vip?c=REZUOC) | 16 CNY | 100G | 54 |
-| [Убыточный аэропорт](https://www.xn--mes358aby2apfg.site/register?code=OufF6cCL) | 19 CNY | 1000G | 37 |
-| [Kitty](https://kitty.su/#/register?code=FodKng1b) | 24 CNY | 1 год | 42 |
-| [Yuyun Airport](https://cloudfisher.net/web/#/login?code=NatdlqpR) | 38 CNY | 200G | 32 |
-| [Ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8) | 40 CNY | 100G | 70 |
-| [Супервыгодный](https://cshjc.shop/register?code=GadIbTHc) | 51 CNY | 666G | 40 |
-| [Baobei Cloud](https://web1.bby004.com/#/register?code=WRvmmqIu) | 55 CNY | 600G | 64 |
-| [Qiansu Cat](https://tmsreta.top/#/register?code=mmgD0jY7) | 68 CNY | 512G | 46 |
-| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5) | 98 CNY | 280G | 140 |
+| --- | --- | --- | --- |
+| [Ифэнь (Одна копейка)](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12 ¥ | 100 ГБ | 30 |
+| [Нюби (Крутой)](https://1.jnk.ink/LYet7x) | 14 ¥ | 200 ГБ | 31 |
+| [Родник Нунфу](https://1.jnk.ink/i1fXTMYk) | 15 ¥ | 200 ГБ | 40 |
+| [Властелин колец](https://1.jnk.ink/L4q20S) | 15 ¥ | 130 ГБ | 48 |
+| [speedy](https://cloud.speedypro.xyz/#/register?code=RTSPWuvE) | 15 ¥ | 100 ГБ | 42 |
+| [FlashGet (Интернет-экспресс)](https://wjkc66.vip?c=REZUOC) | 16 ¥ | 100 ГБ | 54 |
+| [Убыточный аэропорт](https://www.xn--mes358aby2apfg.site/register?code=OufF6cCL) | 19 ¥ | 1000 ГБ | 37 |
+| [Летящий кролик](https://www.xn--9kq10e0y7h.site/index.html?register=TtwX5VXt) | 30 ¥ | 100 ГБ | 80 |
+| [Облако сокровищ](https://1.jnk.ink/xxPwfy) | 55 ¥ | 600 ГБ | 64 |
+| [Кот быстрой тысячи](https://tmsreta.top/#/register?code=mmgD0jY7) | 68 ¥ | 512 ГБ | 46 |
+| [Свободный кот](https://us.freecat.cc/register?code=czdF7PXY) | 50 ¥ | 500 ГБ | 90 |
 
 - leeulen60@gmail.com
 
@@ -93,3 +87,9 @@ type: docs
 4. После получения письма я отправлю вам VPN-узлы.
 
 ## [Руководство: оплата USDT через OKX](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E4%BD%BF%E7%94%A8%E6%AC%A7%E6%98%93okx%E8%BF%9B%E8%A1%8Cusdt%E4%BB%98%E6%AC%BE%E6%95%99%E7%A8%8B/)
+
+
+
+
+
+

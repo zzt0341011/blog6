@@ -341,17 +341,18 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlx1RDgzQ1x1RERFRlx1RDgzQ1x1RERGNSBcdTY1
 * Следующие провайдеры взимают плату в зависимости от объёма трафика, на их сайтах есть инструкции по установке и использованию.
 * После покупки трафика нет ограничения по времени — можно использовать, пока не закончится трафик.
 
-| Название                                                                      | Цена     | Трафик | Кол-во узлов |
-| :---------------------------------------------------------------------------- | :------- | :----- | :----------- |
-| [Mojie](https://mojie.xn--yrs494l.com/register?aff=BpCuERz0)                              | 1 юань   | 2G     | 48           |
-| [Pikachu](https://pkhub.net/#/register?code=A6O9EIj0)                         | 4.5 юаня | 10G    | 42           |
-| [NetExpress](https://wjkc66.vip?c=REZUOC)                                     | 7 юаней  | 20G    | 54           |
-| [Yifen](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK)                | 12 юаней | 100G   | 40           |
-| [Niubi](https://6666b.idsduf.com/#/login?code=sT9kLfc6)                       | 13 юаней | 200G   | 41           |
-| [Flying Rabbit](https://www.xn--9kq10e0y7h.site/index.html?register=TtwX5VXt) | 30 юаней | 100G   | 80           |
-| [Baby Cloud](https://web1.bby011.com/#/register?code=8xTTMr2f)                | 55 юаней | 600G   | 64           |
-| [ofopp](https://kk.ofopp.net/#/register?code=A2UmuXR8)                        | 40 юаней | 100G   | 70           |
-| [Qiansu Cat](https://tmsreta.top/#/register?code=mmgD0jY7)                    | 68 юаней | 512G   | 46           |
-| [Naiyun](https://www.v2ny.me?path=register&code=05XjPGu5)                     | 98 юаней | 280G   | 140          |
+| Название | Цена | Трафик | Кол-во узлов |
+| --- | --- | --- | --- |
+| [Ифэнь (Одна копейка)](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12 ¥ | 100 ГБ | 30 |
+| [Нюби (Крутой)](https://1.jnk.ink/LYet7x) | 14 ¥ | 200 ГБ | 31 |
+| [Родник Нунфу](https://1.jnk.ink/i1fXTMYk) | 15 ¥ | 200 ГБ | 40 |
+| [Властелин колец](https://1.jnk.ink/L4q20S) | 15 ¥ | 130 ГБ | 48 |
+| [speedy](https://cloud.speedypro.xyz/#/register?code=RTSPWuvE) | 15 ¥ | 100 ГБ | 42 |
+| [FlashGet (Интернет-экспресс)](https://wjkc66.vip?c=REZUOC) | 16 ¥ | 100 ГБ | 54 |
+| [Убыточный аэропорт](https://www.xn--mes358aby2apfg.site/register?code=OufF6cCL) | 19 ¥ | 1000 ГБ | 37 |
+| [Летящий кролик](https://www.xn--9kq10e0y7h.site/index.html?register=TtwX5VXt) | 30 ¥ | 100 ГБ | 80 |
+| [Облако сокровищ](https://1.jnk.ink/xxPwfy) | 55 ¥ | 600 ГБ | 64 |
+| [Кот быстрой тысячи](https://tmsreta.top/#/register?code=mmgD0jY7) | 68 ¥ | 512 ГБ | 46 |
+| [Свободный кот](https://us.freecat.cc/register?code=czdF7PXY) | 50 ¥ | 500 ГБ | 90 |
 
 * [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
