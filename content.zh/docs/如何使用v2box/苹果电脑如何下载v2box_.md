@@ -73,17 +73,14 @@ https://20.500551.xyz/
 
 | 名 称 | 价 格 | 流 量 | 节点数 |
 | :--- | :--- | :--- | :--- |
-| [一分](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12元 | 100G | 30个 |
+| [魔戒](https://1.jnk.ink/L4q20S) | 1元 | 1G | 30个 |
+| [网际快车](https://1.jnk.ink/ad2RVl) | 7元 | 20G | 54个 |
 | [牛逼](https://1.jnk.ink/LYet7x) | 14元 | 200G | 31个 |
-| [农夫山泉](https://1.jnk.ink/i1fXTMYk)    | 15元   | 200G |40个|
-| [魔戒](https://1.jnk.ink/L4q20S) | 15元 | 130G | 48个 |
-| [speedy](https://cloud.speedypro.xyz/#/register?code=RTSPWuvE) | 15元 | 100G | 42个 |
-| [网际快车](https://wjkc66.vip?c=REZUOC) | 16元 | 100G | 54个 |
-| [赔钱机场](https://www.xn--mes358aby2apfg.site/register?code=OufF6cCL) | 19元 | 1000G | 37个 |
-| [飞兔](https://www.xn--9kq10e0y7h.site/index.html?register=TtwX5VXt) | 30元 | 100G | 80个 |
+| [飞兔](https://1.jnk.ink/bbXkiN) | 30元 | 100G | 80个 |
+| [农夫山泉](https://1.jnk.ink/i1fXTMYk)    | 45元   | 200G |40个|
 | [宝贝云](https://1.jnk.ink/xxPwfy) | 55元 | 600G | 64个 |
-| [千速猫](https://tmsreta.top/#/register?code=mmgD0jY7) | 68元 | 512G | 46个 |
-| [自由猫](https://us.freecat.cc/register?code=czdF7PXY) | 50元 | 500G | 90个 |
+| [自由猫](https://1.jnk.ink/haO8Dr) | 89元 | 200G | 71个 |
+| [fscloud](https://1.jnk.ink/nKXcqQ) | 99元 | 1000G | 82个 |
 
 
 
@@ -92,7 +89,7 @@ https://20.500551.xyz/
 - 2、黑客通过工程学和加密学，可以很容易找出你的银行密码，敏感信息
 - 3、出现这一切的根本原因在于，你的网络流量经过了黑客的服务器，也就是他的免费v2box节点
 - 4、一年10usdt，包含美国，法国，英国，新加坡等8个国家节点
-- 5、0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b
+- 5、0x68AE1215B05Be228A035174db54aC44ebE4364dd
 - 6、这是我的收款二维码，Arbitrum One网络：
 - ![usdt-pay](https://v2box.pro/img/usdt-arb.jpg)
 - 7、我的邮箱地址：leeulen60@gmail.com
