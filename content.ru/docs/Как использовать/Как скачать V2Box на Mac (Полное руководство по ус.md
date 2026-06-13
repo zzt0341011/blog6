@@ -241,15 +241,16 @@ V2Box
 * без ограничения по времени
 * трафик используется до полного расходования
 
-| Название                                                                  | Цена | Трафик | Узлы |
-| :------------------------------------------------------------------------ | :--- | :----- | :--- |
-| [Yifen](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK)            | ¥12  | 100GB  | 30   |
-| [Niubi](https://1.jnk.ink/LYet7x)                                         | ¥14  | 200GB  | 31   |
-| [Nongfu](https://1.jnk.ink/i1fXTMYk)                                      | ¥15  | 200GB  | 40   |
-| [Mojie](https://1.jnk.ink/L4q20S)                                         | ¥15  | 130GB  | 48   |
-| [Speedy](https://cloud.speedypro.xyz/#/register?code=RTSPWuvE)            | ¥15  | 100GB  | 42   |
-| [NetExpress](https://wjkc66.vip?c=REZUOC)                                 | ¥16  | 100GB  | 54   |
-| [LossAirport](https://www.xn--mes358aby2apfg.site/register?code=OufF6cCL) | ¥19  | 1000GB | 37   |
+| Название | Цена | Трафик | Узлы |
+| :--- | :--- | :--- | :--- |
+| [Моцзе](https://1.jnk.ink/L4q20S) | 1 ¥ | 1 ГБ | 30 |
+| [Ванцзи Экспресс](https://1.jnk.ink/ad2RVl) | 7 ¥ | 20 ГБ | 54 |
+| [Нюби](https://1.jnk.ink/LYet7x) | 14 ¥ | 200 ГБ | 31 |
+| [Фэйту](https://1.jnk.ink/bbXkiN) | 30 ¥ | 100 ГБ | 80 |
+| [Нунфу Спринг](https://1.jnk.ink/i1fXTMYk) | 45 ¥ | 200 ГБ | 40 |
+| [Баобэй Клауд](https://1.jnk.ink/xxPwfy) | 55 ¥ | 600 ГБ | 64 |
+| [Фридом Кэт](https://1.jnk.ink/haO8Dr) | 89 ¥ | 200 ГБ | 71 |
+| [fscloud](https://1.jnk.ink/nKXcqQ) | 99 ¥ | 1000 ГБ | 82 |
 
 ---
 
@@ -287,7 +288,7 @@ V2Box
 ### Адрес для оплаты (Arbitrum One)
 
 ```
-0x8d4744a8d6d617634d054edf9031bb5d77f2fd4b
+0x68AE1215B05Be228A035174db54aC44ebE4364dd
 ```
 
 ### QR-код оплаты
