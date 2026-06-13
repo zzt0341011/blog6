@@ -54,18 +54,15 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlx1RDgzQ1x1RERFRlx1RDgzQ1x1RERGNSBcdTY1
 * The following providers charge based on data usage, and their websites include tutorials on installation and usage.
 * After purchasing data, there’s no time limit — you can use it until the data runs out.
 
-| Name | Price | Data | Nodes |
-| --- | --- | --- | --- |
-| [One Cent](https://xn--4gqx1hgtfdmt.com/#/register?code=Aqr3awfK) | 12 CNY | 100G | 30 |
-| [Niubi (Awesome)](https://1.jnk.ink/LYet7x) | 14 CNY | 200G | 31 |
-| [Nongfu Spring](https://1.jnk.ink/i1fXTMYk) | 15 CNY | 200G | 40 |
-| [Magic Ring (Lord of the Rings)](https://1.jnk.ink/L4q20S) | 15 CNY | 130G | 48 |
-| [speedy](https://cloud.speedypro.xyz/#/register?code=RTSPWuvE) | 15 CNY | 100G | 42 |
-| [FlashGet (Internet Express)](https://wjkc66.vip?c=REZUOC) | 16 CNY | 100G | 54 |
-| [Loss-Making Airport](https://www.xn--mes358aby2apfg.site/register?code=OufF6cCL) | 19 CNY | 1000G | 37 |
-| [Flying Rabbit](https://www.xn--9kq10e0y7h.site/index.html?register=TtwX5VXt) | 30 CNY | 100G | 80 |
-| [Baby Cloud](https://1.jnk.ink/xxPwfy) | 55 CNY | 600G | 64 |
-| [Speedy Cat](https://tmsreta.top/#/register?code=mmgD0jY7) | 68 CNY | 512G | 46 |
-| [Free Cat](https://us.freecat.cc/register?code=czdF7PXY) | 50 CNY | 500G | 90 |
+| Name | Price | Traffic | Nodes |
+| :--- | :--- | :--- | :--- |
+| [Mojie](https://1.jnk.ink/L4q20S) | ¥1 | 1GB | 30 |
+| [Wangji Express](https://1.jnk.ink/ad2RVl) | ¥7 | 20GB | 54 |
+| [Niubi](https://1.jnk.ink/LYet7x) | ¥14 | 200GB | 31 |
+| [Feitu](https://1.jnk.ink/bbXkiN) | ¥30 | 100GB | 80 |
+| [Nongfu Spring](https://1.jnk.ink/i1fXTMYk) | ¥45 | 200GB | 40 |
+| [Baobei Cloud](https://1.jnk.ink/xxPwfy) | ¥55 | 600GB | 64 |
+| [Freedom Cat](https://1.jnk.ink/haO8Dr) | ¥89 | 200GB | 71 |
+| [fscloud](https://1.jnk.ink/nKXcqQ) | ¥99 | 1000GB | 82 |
 
 * [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
