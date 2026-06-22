@@ -6,7 +6,7 @@ type: docs
 * * *
 ## Введение в v2box
 
-[v2box](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690) — это продвинутое VPN-прокси-приложение. Оно обеспечивает безопасное и бесшовное подключение к интернету с помощью прокси-технологий, повышая уровень безопасности и улучшая пользовательский опыт в сети. По функциональности оно похоже на такие приложения, как [hiddify](https://hiddify.me/zh), [karing](https://karing.biz/zh), [mahsang](https://mahsang.pro), [nekobox](https://nekobox.info/zh), [flclash](https://flclash.xyz/zh), Surge, Stash, [shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118) и [v2rayNG](https://play.google.com/store/apps/details?id=com.v2ray.ang&hl=en).
+[v2box](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690) — это продвинутое VPN-прокси-приложение. Оно обеспечивает безопасное и бесшовное подключение к интернету с помощью прокси-технологий, повышая уровень безопасности и улучшая пользовательский опыт в сети. По функциональности оно похоже на такие приложения, как [hiddify](https://hiddify.me/zh), [karing](https://karing.biz/zh), [mahsang](https://mahsang.pro), [nekobox](https://nekobox.info/zh), [flclash](https://flclash.xyz/zh), Surge, Stash, [shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118) и [v2rayNG](https://play.google.com/store/apps/details?id=com.v2ray.ang&hl=en)、[npvtunnel](https://npvtunnel.dev/ru/).
 
 ![v2box Introduction](https://v2box.pro/img/v2box-en-001.jpg)
 
