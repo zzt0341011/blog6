@@ -56,7 +56,7 @@ v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexa
 
 ## v2box购买节点
 
-- 以农夫山泉机场为例，[打开网际快车官方网站](https://1.jnk.ink/ad2RVl)
+- 以网际快车机场为例，[打开网际快车官方网站](https://1.jnk.ink/ad2RVl)
 - 这个机场已经稳定运行了3年，拥有不限时间的套餐，7元20G，非常划算
 - 输入自己的邮箱，比如[QQ邮箱](https://mail.qq.com/)，[163邮箱](https://mail.163.com/)，[126邮箱](https://mail.126.com/)、[outlook](https://outlook.com/)都可以
 
