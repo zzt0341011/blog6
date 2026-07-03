@@ -65,7 +65,7 @@ v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexa
 
 
 - 注册成功以后，点击左上角购买订阅
-- 然后选择纯流量，因为不限制时间，所以更加划算，15元200G套餐
+- 然后选择纯流量，因为不限制时间，所以更加划算，7元20G套餐
 
 
 ![v2box-nongfu002.jpg](https://v2box.pro/img/v2box-nongfu002.jpg)
