@@ -6,7 +6,7 @@ type: docs
 * * *
 ## v2box 介绍
 
-[v2box](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690)是一款高级vpn代理程序，它通过代理实现安全无缝的互联网连接，以增加使用互联网的安全性和联网体验。他和这些软件类似，[hiddify](https://hiddify.me/zh)，[karing](https://karing.biz/zh)，[mahsang](https://mahsang.pro),[nekobox](https://nekobox.info/zh),[flclash](https://flclash.xyz/zh),surge，stash, [shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118),[v2rayNG](https://play.google.com/store/apps/details?id=com.v2ray.ang&hl=en)、[npvtunnel](https://npvtunnel.dev/zh/)。
+[v2box](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690)是一款高级vpn代理程序，它通过代理实现安全无缝的互联网连接，以增加使用互联网的安全性和联网体验。他和这些软件类似，[hiddify](https://hiddify.me/zh)，[karing](https://karing.biz/zh)，[mahsang](https://mahsang.pro),[nekobox](https://nekobox.info/zh),[flclash](https://flclash.xyz/zh),surge，stash, [shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118),[v2rayNG](https://play.google.com/store/apps/details?id=com.v2ray.ang&hl=en)、[npvtunnel](https://npvtunnel.dev/zh/)、[clash verge](https://clashvergerev.app/zh)。
 
 ![v2box介绍](https://v2box.pro/img/v2box-en-001.jpg)
 
