@@ -1,4 +1,4 @@
-## Бесплатные узлы hiddify next, обновлено 19/08/2026
+## Бесплатные узлы hiddify next, обновлено25/08/2026
 
 ### Бесплатные узлы, протестированы и доступны в тот же день, просто импортируйте их в клиент hiddify next, чтобы использовать
 
@@ -13,17 +13,17 @@
 * Список узлов
 
 ```
-vless://e28c2204-a259-4f0c-b9a5-57e390fc3ab0@103.137.215.233:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=k_w0QOrnHpsCOiQsz-EY7NZs14BpB2fn2_zHt0UTMGw&sid=d8324dce91b5c3a6&type=tcp&headerType=none#vless-742983206
-hysteria2://SODC8y5QS1cqF7zX@54.116.41.191:16001?sni=kor-ls-b-2.nebulacloud.win&insecure=1#hysteria2-743190623
-hysteria2://vik7pgPgqnWuAngj@38.207.130.119:16001?sni=jp-akile-2.nebulacloud.win&insecure=1#hysteria2-738059862
-hysteria2://1e3a5c5fde1da9dd1358b4adeb0c4ca1@45.32.252.144:443?sni=vps.vpsv.cc&insecure=0#hysteria2-755770771
-vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogInZtZXNzLTczMjQzODU0NyIsDQogICJhZGQiOiAidG9reW8wMi56Z2pvay5jb20iLA0KICAicG9ydCI6ICI0NDMiLA0KICAiaWQiOiAiM2ZlMTEzZjktZTU2NC00MTExLWI4YzctMTFmNTk3Njg3Njg5IiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ3cyIsDQogICJ0eXBlIjogIm5vbmUiLA0KICAiaG9zdCI6ICIiLA0KICAicGF0aCI6ICIvIiwNCiAgInRscyI6ICJ0bHMiLA0KICAic25pIjogInRva3lvMDIuemdqb2suY29tIiwNCiAgImFscG4iOiAiIiwNCiAgImZwIjogIiINCn0=
-trojan://6ec301428255a78a1d826988d86cc87e@2c.fast9988.com:50887?security=tls&sni=2c.fast9988.com&allowInsecure=1&type=tcp&headerType=none#trojan-655837401
-hysteria2://8QZxuj7FY6XFauss@43.198.206.146:26001?sni=hk-ls-q-7.czzhkractqqakfzdmrgd.cc&insecure=1#hysteria2-743190624
-trojan://6ec301428255a78a1d826988d86cc87e@2c.fast9988.com:50887?security=tls&sni=www.nintendogames.net&type=tcp&headerType=none#trojan-620155290
-trojan://EQ30679154@definite-gazelle.rooster465.autos:443?security=tls&type=tcp&headerType=none#trojan-718264871
-trojan://EQ30679154@wealthy-gobbler.rooster465.autos:443?security=tls&sni=wealthy-gobbler.rooster465.autos&allowInsecure=1&type=tcp&headerType=none#trojan-742987388
-hysteria2://UjppsXKzXN1iruLY@43.198.243.142:56001?sni=hk-ls-p-3.czzhkractqqakfzdmrgd.cc&insecure=1#hysteria2-743190456
+trojan://a126f35c-e832-4115-8593-b723ade3f7be@dd1d1.catcat321.com:16903?security=tls&sni=d.twj1.cat.bilibili.com&allowInsecure=1&type=tcp&headerType=none#trojan-908512914
+trojan://a126f35c-e832-4115-8593-b723ade3f7be@rrr2.tube-cat.com:18372?security=tls&sni=r.tw3.cat.bilibili.com&allowInsecure=1&type=tcp&headerType=none#trojan-908512917
+trojan://58d1a580a3fc4a87@w192m.iamnew2020.top:99?security=tls&allowInsecure=1&type=tcp&headerType=none#trojan-912552547
+trojan://e9c4b07725ff4ad2@ikhk165.iamnew2020.top:20015?security=tls&type=tcp&headerType=none#trojan-909630534
+trojan://a126f35c-e832-4115-8593-b723ade3f7be@kkvlvvq-a.catcat321.com:20066?security=tls&sni=hk.catxstar.com&allowInsecure=1&type=tcp&headerType=none#%F0%9F%87%BA%F0%9F%87%A6UA_1%7C3.0MB%2Fs
+trojan://a126f35c-e832-4115-8593-b723ade3f7be@hkdcrtc-e.catcat321.com:20085?security=tls&sni=hk.catxstar.com&allowInsecure=1&type=tcp&headerType=none#%F0%9F%87%B3%F0%9F%87%B4NO_1%7C3.0MB%2Fs
+vless://73bcd72f-9545-4cb8-8daf-7d004501880d@104.19.144.140:8443?encryption=none&security=tls&sni=wzknb.pages.dev&fp=chrome&type=ws&host=wzknb.pages.dev&path=%2Fproxyip%3D179.255.104.87%2C179.255.116.198%2C179.255.101.56%2C142.248.218.6%2C142.248.218.4%2C45.76.79.239%2C179.255.152.163%2C208.68.180.240#%F0%9F%87%BA%F0%9F%87%B8US_5%7C1.2MB%2Fs
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlx1RDgzQ1x1RERFRFx1RDgzQ1x1RERGMEhLXzJ8NC40TUIvcyIsDQogICJhZGQiOiAicGxhbmIubW9qY24uY29tLmxpbnV4bGgueGluIiwNCiAgInBvcnQiOiAiMTY2MzIiLA0KICAiaWQiOiAiOTdjNjM4YzYtODZkNS00Y2Y2LWI3MGItMTE0YzY4MDliNjM3IiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ3cyIsDQogICJ0eXBlIjogIm5vbmUiLA0KICAiaG9zdCI6ICI0MDdhMmJjNmQ0NTJmZjkzZTZkN2I3MzA3ODUzOWQ5ZS5tb2Jnc2xiLnRiY2FjaGUuY29tIiwNCiAgInBhdGgiOiAiLyIsDQogICJ0bHMiOiAiIiwNCiAgInNuaSI6ICIiLA0KICAiYWxwbiI6ICIiLA0KICAiZnAiOiAiIg0KfQ==
+ss://YWVzLTI1Ni1nY206QnV0dGVyZmx5MTIzQHF3ZTk1Mjc%3D@103.236.66.4:50001#CN%E3%80%90%E6%9C%BA%E5%9C%BA%E6%8E%A8%E8%8D%90%EF%BC%9Ahttps%3A%2F%2Fa9a.xyz%E3%80%9122
+ss://YWVzLTI1Ni1nY206QnV0dGVyZmx5MTIzQHF3ZTk1Mjc%3D@103.236.66.4:50003#CN%E3%80%90%E6%9C%BA%E5%9C%BA%E6%8E%A8%E8%8D%90%EF%BC%9Ahttps%3A%2F%2Fa9a.xyz%E3%80%9121
+ss://YWVzLTI1Ni1nY206QnV0dGVyZmx5MTIzQHF3ZTk1Mjc%3D@103.236.66.4:40002#CN%E3%80%90%E6%9C%BA%E5%9C%BA%E6%8E%A8%E8%8D%90%EF%BC%9Ahttps%3A%2F%2Fa9a.xyz%E3%80%9119
 
 ```
 
