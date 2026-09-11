@@ -1,4 +1,4 @@
-## 免费v2box节点，2026年09月03日更新
+## 免费v2box节点，2026年09月11日更新
 ### 免费节点、当天测试可用，导入hiddify next客户端即可使用
 
 
@@ -11,17 +11,14 @@
 - 节点列表
 
 ```
-hysteria2://Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s@205.237.109.175:8443?sni=hopp-netherland-new.dynuddns.net&insecure=0#hysteria2-1058393305
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-in-001.fastervpn.world:443?sni=vpn-in-001.fastervpn.world&insecure=1#hysteria2-658428995
-hysteria2://9Me_Jx935gnHx13_Nx45M_NYXe037js_Be4z@162.249.126.2:8443?sni=hopp-germany-new.ddnsguru.com&insecure=1#hysteria2-1059437573
-hysteria2://Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s@205.237.109.168:8443?sni=hopp-netherland-new.dynuddns.net&insecure=0#hysteria2-1015696588
-vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@china.mfa.gov.ua:443?encryption=none&security=tls&sni=o38nm.5nyl.4kp.hh.vavava.kdns.fr&type=ws&host=o38nm.5nyl.4kp.hh.vavava.kdns.fr&path=%2F%3Fed%3D2560#vless-1100563329
-vless://d7430ae7-320c-4658-808b-3006d0627d82@85.155.178.96:443?encryption=none&security=reality&sni=us03.glaveda.net&fp=safari&pbk=QJW15WZWLNjA8KEpe4GqSdOe4rfW8KgqjjVmKxPk-ng&sid=3fa234ea9feaa048&type=grpc&authority=&serviceName=gun&mode=gun#vless-1089136235
-vless://bbfd1f68-ec64-452f-8404-9e2bcf1df951@138.124.60.146:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=usa.oblaco.bet&fp=firefox&pbk=mJ-0fJDvKp0rhuyUvs1bw4RasRRM-BEOAl9iAZ8gXy0&type=tcp&headerType=none#vless-1086372297
-hysteria2://5a92a9d2-3067-49cd-bfc5-989bbdfc5d52@31.77.220.185:7443?sni=fi.aeternavpn.space&insecure=0#hysteria2-1058393292
-hysteria2://52e3dd44-ed23-4030-b0cc-5b5a953f2d4d@104.165.205.42:8443?sni=speedtestmark.com&insecure=0#hysteria2-1093670535
-vless://47fcef29-ab4e-4aa6-932b-d95a18f28a4e@104.16.10.10:443?encryption=none&security=tls&sni=o38nm.5nyl.4kp.hh.vavava.kdns.fr&type=ws&host=o38nm.5nyl.4kp.hh.vavava.kdns.fr&path=%2F%3Fed%3D2560#vless-1100563318
-vless://F2987FBA-B653-444D-8057-6B6474E448C6@sg4-r.link-t7.com:10039?encryption=none&security=reality&sni=d1.awsstatic.com&fp=chrome&pbk=wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE&sid=686c0ef0&type=grpc&authority=&serviceName=update&mode=gun#%F0%9F%87%B8%F0%9F%87%ACSG_3%7C5.6MB%2Fs
+
+ss://YWVzLTI1Ni1nY206ODFhMjA0MjkxNjVkZjg3ZQ%3D%3D@195.133.23.200:30111#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20%40Raydikalx%20%7C%20DA162A
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjMDMyYzM4MzNkNGI4NmI5@87.83.220.214:10210#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%40Raydikalx%20%7C%206D91EB
+hysteria2://maintell@152.70.237.123:2053?sni=bing.com&insecure=1#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2C%20Yangcheondong%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://a57223c7-3581-4fec-9bc4-ad5c30900efb@support.zoom.us:80?encryption=none&security=none&type=ws&host=free-server.techsonic.dev&path=%2Ffree-server.techsonic.dev#%F0%9F%87%B8%F0%9F%87%AC%20%7C%20%40WhiteDNS%20%7C%20SG160%7C5.7MB%2Fs%7CDNSOK%7CGPT%E2%81%BA-SG
+hysteria2://f317b5d6-d399-4d3d-a051-89d674ae953c@msk.frkn.org:443?insecure=0#%F0%9F%87%B7%F0%9F%87%BA%20Russia%2C%20Moscow%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+hysteria2://f317b5d6-d399-4d3d-a051-89d674ae953c@msk.frkn.org:443?sni=msk.frkn.org&insecure=0#%F0%9F%87%B7%F0%9F%87%BA%20Russia%2C%20Moscow%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://66936521-52b4-47ac-9aeb-6f292e352797@170.114.52.22:443?encryption=none&security=tls&sni=asia.csmasterofficial.store&alpn=h2&fp=chrome&type=ws&host=asia.csmasterofficial.store&path=%2Fcs#%F0%9F%87%B8%F0%9F%87%AC%20%7C%20%40WhiteDNS%20%7C%20SG161%7C5.3MB%2Fs%7CDNSOK%7CGPT%E2%81%BA-SG
 
 ```
 
