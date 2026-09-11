@@ -1,54 +1,74 @@
+---
+title: "Как скачать v2box на iPhone | Получение американского Apple ID — полное руководство"
+description: "Подробная инструкция по скачиванию и установке прокси-приложения v2box на iPhone в странах с ограничениями. Несколько способов получить американский Apple ID (общие аккаунты, покупка, временный ID от аэропорта), рекомендации сервисов и бесплатные узлы."
+keywords: ["v2box", "v2box iOS", "скачать v2box iPhone", "американский Apple ID", "инструкция v2box", "прокси для iPhone", "VPN для iOS"]
+---
 
+# Как скачать v2box на iPhone — полное руководство
 
-v2box — это мультиплатформенный инструмент сетевого прокси, который поддерживает несколько протоколов и доступен как для iOS, так и для Android. Однако в некоторых странах его нельзя загрузить напрямую на iOS, поэтому вам понадобится зарубежный Apple ID.
+v2box — это многоплатформенный сетевой прокси-инструмент, поддерживающий различные протоколы и работающий на iOS и Android. Однако в некоторых странах (например, в Китае) его нельзя скачать напрямую из местного App Store, поэтому требуется **американский (зарубежный) Apple ID**.
+
 Ниже приведены несколько способов получения американского Apple ID.
 
-### 1. Купить американский Apple ID
+## 1. Использование временных / общих ID
 
-Сайт: [https://bnb.lat/buy/2](https://bnb.lat/buy/2)
+### 1.1 Общие зарубежные Apple ID
 
-![v2box10001.jpg](https://v2box.pro/img/v2box10001.jpg)
+- Важно: некоторые ID могут перестать работать — просто смените на другой
+- После скачивания приложения сразу выйдите из аккаунта
+- Входите **только через App Store**, а не через настройки системы
+- Последнее обновление: 11 сентября 2026
 
-### 2. Использовать временный ID
+| Аккаунт | Пароль |
+|------|------|
+| david7zksmunoz@hotmail.com | TzTx3!zd |
+| DeborazpiHarr967@icloud.com | x5Qt9ch9m9 |
+| jarvarisrivetteuf3409@gmail.com | VG7j2eeg4C |
+| AllenMilliepyl879@gmail.com | 44s41NP3MD5pf3 |
+| BettyGarcia5be56@gmail.com | 44s4nrRa3yZnJ5 |
 
-Сайт: [https://aunlock.laomaos.com/share/qGCVyahUfp](https://aunlock.laomaos.com/share/qGCVyahUfp)
-https://appi.lol
-https://idusr.com
-https://ccbaohe.com/appleID
-https://free.mayun.us
-https://best.iwanshare.club
-https://best.iwanshare.club/acc1.html
-https://apple.vwo50.buzz/filter_page.php
-https://xhj.ios999.vip
-https://xhj.ipaxxs.cn
-https://xhj.ipaxxs.cn/xhj2
-https://free.shadowrocket.online
-https://www.lanhaiblog.com/post/3.html
-https://www.fengche666.net/doc/1642
-https://wukongdy15.top
-https://nnntk.com/share/id
-https://nnntk.com/share/app
-https://www.appstore.autos
-https://id.ali-door.top/share/umoKGeJwOa
-![shadowrocket11002.jpg](https://shadowrocket.ink/img/baobei10002.jpg)
+### 1.2 Покупка готового американского Apple ID
 
-## Рекомендованные сервисы
+- [Купить американский Apple ID](https://shop.bnb.lat/products/usa-appleid-shadowrocket)
+- После покупки можно использовать постоянно
 
-* Следующие провайдеры взимают плату в зависимости от объёма трафика, на их сайтах есть инструкции по установке и использованию.
-* После покупки трафика нет ограничения по времени — можно использовать, пока не закончится трафик.
+![npv-apple-id-1001.jpg](https://npvtunnel.dev/img/npv-apple-id-1001.jpg)
+
+### 1.3 Покупка подписки на аэропорт + временный американский ID
+
+[Зарегистрироваться в аэропорте Моцзе](https://1.jnk.ink/L4q20S)
+
+![npv-apple-id-1002.jpg](https://npvtunnel.dev/img/npv-apple-id-1002.jpg)
+
+- Нажмите «Купить подписку»
+- Выберите подходящий тариф (рекомендуется 1 юань / 1 ГБ)
+
+![npv-apple-id-1003.jpg](https://npvtunnel.dev/img/npv-apple-id-1003.jpg)
+
+- Перейдите в «Инструкция по использованию» → «iPhone/iPad» → найдите раздел с общими ID
+
+![npv-apple-id-1004.jpg](https://npvtunnel.dev/img/npv-apple-id-1004.jpg)
+
+## 2. Войдите в App Store и скачайте v2box
+
+Следуйте шагам, показанным на изображении ниже:
+
+![v2box-appstore1.jpg](https://v2box.pro/img/v2box-appstore1.jpg)
+
+## Рекомендуемые аэропорты
+
+* Услуги ниже оплачиваются по объёму трафика. На сайтах есть инструкции по установке и использованию программного обеспечения.
+* После покупки трафика ограничений по времени нет — используйте до полного исчерпания.
 
 | Название | Цена | Трафик | Узлы |
 | :--- | :--- | :--- | :--- |
-| [Моцзе](https://1.jnk.ink/L4q20S) | 1 ¥ | 1 ГБ | 30 |
-| [Ванцзи Экспресс](https://1.jnk.ink/ad2RVl) | 7 ¥ | 20 ГБ | 54 |
-| [Нюби](https://1.jnk.ink/LYet7x) | 14 ¥ | 200 ГБ | 31 |
-| [Фэйту](https://1.jnk.ink/bbXkiN) | 30 ¥ | 100 ГБ | 80 |
-| [Нунфу Спринг](https://1.jnk.ink/i1fXTMYk) | 45 ¥ | 200 ГБ | 40 |
-| [Баобэй Клауд](https://1.jnk.ink/xxPwfy) | 55 ¥ | 600 ГБ | 64 |
-| [Фридом Кэт](https://1.jnk.ink/haO8Dr) | 89 ¥ | 200 ГБ | 71 |
-| [fscloud](https://1.jnk.ink/nKXcqQ) | 99 ¥ | 1000 ГБ | 82 |
+| [魔戒](https://1.jnk.ink/L4q20S) | 1 юань | 1 ГБ | 30 |
+| [网际快车](https://1.jnk.ink/ad2RVl) | 7 юаней | 20 ГБ | 54 |
+| [牛逼](https://1.jnk.ink/LYet7x) | 14 юаней | 200 ГБ | 31 |
+| [飞兔](https://1.jnk.ink/bbXkiN) | 30 юаней | 100 ГБ | 80 |
+| [农夫山泉](https://1.jnk.ink/i1fXTMYk) | 45 юаней | 200 ГБ | 40 |
+| [宝贝云](https://1.jnk.ink/xxPwfy) | 55 юаней | 600 ГБ | 64 |
+| [自由猫](https://1.jnk.ink/haO8Dr) | 89 юаней | 200 ГБ | 71 |
+| [fscloud](https://1.jnk.ink/nKXcqQ) | 99 юаней | 1000 ГБ | 82 |
 
-* [leeulen60@gmail.com](mailto:leeulen60@gmail.com)
-
-* [Получить бесплатные узлы v2box](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E8%8E%B7%E5%8F%96%E5%85%8D%E8%B4%B9v2box%E8%8A%82%E7%82%B9/)
-
+- [Получить бесплатные узлы v2box](https://v2box.pro/zh/docs/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8v2box/%E8%8E%B7%E5%8F%96%E5%85%8D%E8%B4%B9v2box%E8%8A%82%E7%82%B9/)
