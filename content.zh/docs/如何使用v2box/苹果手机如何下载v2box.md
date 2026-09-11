@@ -2,43 +2,52 @@ v2box是一个多平台的网络代理工具，支持多种协议，包括在ios
 
 
 
-### 一、购买一个美国id
-
-网址：[https://bnb.lat/buy/2](https://bnb.lat/buy/2)
-
-![v2box10001.jpg](https://v2box.pro/img/v2box10001.jpg)
-
-### 二、使用临时id
-
-**以下网址都提供免费临时美国id
-大部分都可以使用
-切记不能从设置登录，只能登录[appstore](https://www.apple.com/app-store/)
-下载完v2box以后，请及时退出，避免锁机**
 
 
-- [https://aunlock.laomaos.com/share/qGCVyahUfp](https://aunlock.laomaos.com/share/qGCVyahUfp)
-- https://appi.lol
-- https://idusr.com
-- https://ccbaohe.com/appleID
-- https://free.mayun.us
-- https://best.iwanshare.club
-- https://best.iwanshare.club/acc1.html
-- https://apple.vwo50.buzz/filter_page.php
-- https://xhj.ios999.vip
-- https://xhj.ipaxxs.cn
-- https://xhj.ipaxxs.cn/xhj2
-- https://free.shadowrocket.online
-- https://www.lanhaiblog.com/post/3.html
-- https://www.fengche666.net/doc/1642
-- https://wukongdy15.top
-- https://nnntk.com/share/id
-- https://nnntk.com/share/app
-- https://www.appstore.autos
-- https://id.ali-door.top/share/umoKGeJwOa
+## 一、使用临时id
 
-![shadowrocket11002.jpg](https://shadowrocket.ink/img/baobei10002.jpg)
+### 1. 海外共享苹果账号
 
-### 三、登录appstore，下载v2box即可
+- 友情提示：部分 ID 可能失效，更换即可
+- 下载完应用后请立即退出苹果账号
+- 请务必在 **App Store** 登录，不要在系统设置中登录
+- 最后更新时间：2026年9月9日
+
+| 账号 | 密码 |
+|------|------|
+| 13840856408@163.com | beTra9FeSF |
+| sh3298809@126.com | YJQkkKF3MF |
+| arwinionescu@hotmail.com | PAZP7Pke9p |
+| tisacantara@hotmail.com | vU4RrgJxnS |
+| quodonnell@gmail.com | Dd10096da |
+
+### 2. 购买成品美国苹果 ID
+
+- [点击购买美国 ID](https://shop.bnb.lat/products/usa-appleid-shadowrocket)
+- 购买后可永久使用
+
+![npv-apple-id-1001.jpg](https://npvtunnel.dev/img/npv-apple-id-1001.jpg)
+
+### 3. 购买机场订阅，赠送临时美国 ID
+
+[点击注册魔戒机场](https://1.jnk.ink/L4q20S)
+
+![npv-apple-id-1002.jpg](https://npvtunnel.dev/img/npv-apple-id-1002.jpg)
+
+- 点击购买订阅
+- 选择合适的套餐（推荐 1元1G）
+
+![npv-apple-id-1003.jpg](https://npvtunnel.dev/img/npv-apple-id-1003.jpg)
+
+- 点击「使用教程」→「iPhone/iPad 教程」→ 找到共享 ID
+
+![npv-apple-id-1004.jpg](https://npvtunnel.dev/img/npv-apple-id-1004.jpg)
+
+### 4. 美国 ID 使用方法（图示）
+
+![karing-1004.jpg](https://karing.biz/img/karing-1005.jpg)
+
+### 二、登录appstore，下载v2box即可
 
 - 按照下图的操作步骤操作即可
 
