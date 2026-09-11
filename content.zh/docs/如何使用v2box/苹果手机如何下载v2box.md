@@ -11,15 +11,15 @@ v2box是一个多平台的网络代理工具，支持多种协议，包括在ios
 - 友情提示：部分 ID 可能失效，更换即可
 - 下载完应用后请立即退出苹果账号
 - 请务必在 **App Store** 登录，不要在系统设置中登录
-- 最后更新时间：2026年9月9日
+- 最后更新时间：2026年9月11日
 
 | 账号 | 密码 |
 |------|------|
-| 13840856408@163.com | beTra9FeSF |
-| sh3298809@126.com | YJQkkKF3MF |
-| arwinionescu@hotmail.com | PAZP7Pke9p |
-| tisacantara@hotmail.com | vU4RrgJxnS |
-| quodonnell@gmail.com | Dd10096da |
+| david7zksmunoz@hotmail.com | TzTx3!zd |
+| DeborazpiHarr967@icloud.com | x5Qt9ch9m9 |
+| jarvarisrivetteuf3409@gmail.com | VG7j2eeg4C |
+| AllenMilliepyl879@gmail.com | 44s41NP3MD5pf3 |
+| BettyGarcia5be56@gmail.com | 44s4nrRa3yZnJ5 |
 
 ### 2. 购买成品美国苹果 ID
 
@@ -43,9 +43,6 @@ v2box是一个多平台的网络代理工具，支持多种协议，包括在ios
 
 ![npv-apple-id-1004.jpg](https://npvtunnel.dev/img/npv-apple-id-1004.jpg)
 
-### 4. 美国 ID 使用方法（图示）
-
-![karing-1004.jpg](https://karing.biz/img/karing-1005.jpg)
 
 ### 二、登录appstore，下载v2box即可
 
