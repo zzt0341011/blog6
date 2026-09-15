@@ -21,7 +21,7 @@ v2box目前支持[安卓](https://play.google.com/store/apps/details?id=dev.hexa
 - [通过Apple Store下载v2box](https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690)
 - [网盘下载地址 1](https://pan1.mene.lol/s/gJVH0)
 
-## [适合小白的安装和使用v2box教程](https://form.v2box.pro/s/cmop35f4c000kqg018lmf5gjd)
+
 
 ## 机场推荐
 
