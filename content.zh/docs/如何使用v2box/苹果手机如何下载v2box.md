@@ -13,13 +13,16 @@ v2box是一个多平台的网络代理工具，支持多种协议，包括在ios
 - 请务必在 **App Store** 登录，不要在系统设置中登录
 - 最后更新时间：2026年9月11日
 
-| 账号 | 密码 |
-|------|------|
-| david7zksmunoz@hotmail.com | TzTx3!zd |
-| DeborazpiHarr967@icloud.com | x5Qt9ch9m9 |
-| jarvarisrivetteuf3409@gmail.com | VG7j2eeg4C |
-| AllenMilliepyl879@gmail.com | 44s41NP3MD5pf3 |
-| BettyGarcia5be56@gmail.com | 44s4nrRa3yZnJ5 |
+```
+15949487368@163.com ---- nZUy9dtqC5
+KevizpiMe644@icloud.com ---- jBh1Vj8EH3
+13973516499@163.com ---- CNkYmfFQC1
+15266540367@163.com ---- CUBw82Syzr
+robertwang380@gmail.com ---- fgKXq3uWA6
+18389589711@163.com ---- 2btVt1a5cu
+jarvarisrivetteuf3409@gmail.com ---- VG7j2eeg4C
+
+```
 
 ### 2. 购买成品美国苹果 ID
 
