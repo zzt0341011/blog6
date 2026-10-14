@@ -1,4 +1,4 @@
-## 免费v2box节点，2026年10月02日更新
+## 免费v2box节点，2026年10月14日更新
 ### 免费节点、当天测试可用，导入hiddify next客户端即可使用
 
 
@@ -12,16 +12,15 @@
 
 ```
 
-vless://a15d1b88-e3f4-4f4d-9c04-462a2965a60a@us51.mech-pro.online:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=us51.mech-pro.online&fp=random&pbk=jbiddtGRgeBvlkjbuA3aU-WPjKgEX87tOVh1mFfvOUI&sid=16e0f049&type=tcp&headerType=none#vless-1619515677
-vless://4b21fbc7-00c2-4665-9788-02153832f9e5@v2ray.aizgl.com:443?encryption=none&security=tls&sni=v2ray.aizgl.com&type=ws&host=v2ray.aizgl.com&path=%2Fxray-ws#vless-1599330388
-vless://a15d1b88-e3f4-4f4d-9c04-462a2965a60a@us51.mech-pro.online:443?encryption=none&flow=xtls-rprx-vision&security=reality&pbk=jbiddtGRgeBvlkjbuA3aU-WPjKgEX87tOVh1mFfvOUI&sid=16e0f049&type=tcp&headerType=none#vless-1626814184
-vless://717d03fa-4678-47a0-b27a-dff61a08ef83@5.223.18.177:80?encryption=none&security=none&type=ws&path=%2F#vless-1617960157
-hysteria2://4729b4c8-1790-11eb-8684-f23c913c8d2b@d68b7bb6-tmm5c0-ts40sw-14g76.nw4.hyhuawei.com:443?sni=d68b7bb6-tmm5c0-ts40sw-14g76.nw4.hyhuawei.com&insecure=1#hysteria2-1623652191
-vless://94def50e-5f3c-4e4c-9719-3325f42d2131@31.76.34.216:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ru-c-1.minzt.su&fp=safari&pbk=XrgbY2hKJQG8QOZO2J1pGmZsbvjSsSWoM9iULIMGK00&spx=%2F&type=tcp&headerType=none#vless-1621933479
-vless://a15d1b88-e3f4-4f4d-9c04-462a2965a60a@140.150.227.51:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=us51.mech-pro.online&fp=random&pbk=jbiddtGRgeBvlkjbuA3aU-WPjKgEX87tOVh1mFfvOUI&sid=16e0f049&type=tcp&headerType=none#vless-1619515674
-hysteria2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?sni=css.rbxcdn.com&insecure=1#hysteria2-722298473
-hysteria2://989aa406-ea9b-11ef-97da-f23c91cfbbc9@12e4d2e3-tmm5c0-tnhx9s-1rnrp.hk3.hyhuawei.com:443?sni=12e4d2e3-tmm5c0-tnhx9s-1rnrp.hk3.hyhuawei.com&insecure=1#hysteria2-1623652180
-hysteria2://e3fdbd22-8c17-11ee-ace4-f23c913c8d2b@d4b379e4-tmm5c0-tphxte-1h5u7.los.hyhuawei.com:443?sni=d4b379e4-tmm5c0-tphxte-1h5u7.los.hyhuawei.com&insecure=1#hysteria2-1623483992
+hysteria2://f83ce3c4-07d9-4895-bd14-cb74abbcab37@qcloudge1.exitvpn.shop:20270?sni=qcloudge1.exitvpn.shop&alpn=h3&insecure=0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
+hysteria2://8bd04756-3beb-4348-82c9-d35453df50ce@sweedenqfds777.qcloud.surf:21223?sni=sweedenqfds777.qcloud.surf&alpn=h3&insecure=0#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%5BBL%5D
+hysteria2://8bd04756-3beb-4348-82c9-d35453df50ce@qcloudge1.exitvpn.shop:20270?insecure=0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
+hysteria2://6656cc0a-5908-4d04-a436-64f5843c0c7a@sweedenqfds777.qcloud.surf:21223?insecure=0#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%5BBL%5D
+hysteria2://f83ce3c4-07d9-4895-bd14-cb74abbcab37@sweedenqfds777.qcloud.surf:21223?sni=sweedenqfds777.qcloud.surf&alpn=h3&insecure=0#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%5BBL%5D
+hysteria2://6656cc0a-5908-4d04-a436-64f5843c0c7a@qcloudge1.exitvpn.shop:20270?sni=qcloudge1.exitvpn.shop&alpn=h3&insecure=0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
+hysteria2://408c51e8-9246-483d-ba73-34ab4e202eb9@finkawwwbroy5.qcloud.surf:20326?insecure=0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
+hysteria2://f83ce3c4-07d9-4895-bd14-cb74abbcab37@qcloudge1.exitvpn.shop:20270?sni=qcloudge1.exitvpn.shop&insecure=0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
+hysteria2://f83ce3c4-07d9-4895-bd14-cb74abbcab37@qcloudge1.exitvpn.shop:20270?insecure=0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
 ```
 
 ## 机场推荐
