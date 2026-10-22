@@ -1,4 +1,4 @@
-## 免费v2box节点，2026年10月14日更新
+## 免费v2box节点，2026年10月22日更新
 ### 免费节点、当天测试可用，导入hiddify next客户端即可使用
 
 
@@ -12,15 +12,16 @@
 
 ```
 
-hysteria2://f83ce3c4-07d9-4895-bd14-cb74abbcab37@qcloudge1.exitvpn.shop:20270?sni=qcloudge1.exitvpn.shop&alpn=h3&insecure=0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
-hysteria2://8bd04756-3beb-4348-82c9-d35453df50ce@sweedenqfds777.qcloud.surf:21223?sni=sweedenqfds777.qcloud.surf&alpn=h3&insecure=0#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%5BBL%5D
-hysteria2://8bd04756-3beb-4348-82c9-d35453df50ce@qcloudge1.exitvpn.shop:20270?insecure=0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
-hysteria2://6656cc0a-5908-4d04-a436-64f5843c0c7a@sweedenqfds777.qcloud.surf:21223?insecure=0#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%5BBL%5D
-hysteria2://f83ce3c4-07d9-4895-bd14-cb74abbcab37@sweedenqfds777.qcloud.surf:21223?sni=sweedenqfds777.qcloud.surf&alpn=h3&insecure=0#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%5BBL%5D
-hysteria2://6656cc0a-5908-4d04-a436-64f5843c0c7a@qcloudge1.exitvpn.shop:20270?sni=qcloudge1.exitvpn.shop&alpn=h3&insecure=0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
-hysteria2://408c51e8-9246-483d-ba73-34ab4e202eb9@finkawwwbroy5.qcloud.surf:20326?insecure=0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
-hysteria2://f83ce3c4-07d9-4895-bd14-cb74abbcab37@qcloudge1.exitvpn.shop:20270?sni=qcloudge1.exitvpn.shop&insecure=0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
-hysteria2://f83ce3c4-07d9-4895-bd14-cb74abbcab37@qcloudge1.exitvpn.shop:20270?insecure=0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
+vless://fffd4cb3-d5e2-4a11-936e-b8da5b240b8d@freev2.cloudflare.182682.xyz:443?encryption=none&security=tls&sni=us-lax.862400.xyz&fp=random&type=ws&host=us-lax.862400.xyz&path=%2Fannouncement%3Fed%3D2048#CA%20%F0%9F%87%A8%F0%9F%87%A6%20%7C%20%40Raydikalx%20%7C%207724A1
+vless://a500be68-4ff6-433b-9968-472be69fab14@77.239.110.89:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=netherlands02.azotvpn.xyz&fp=firefox&pbk=ui9MLRYZIz7S6_1E4fZgoamwTypfQAMwJ1olxGcWomE&sid=fc70174007a393b4&type=tcp&headerType=none#NL%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%40Raydikalx%20%7C%208514CB
+vless://9c794bb7-54fe-4acd-844a-a26209af36c3@194.116.236.113:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=api.mskvibe.fyi&fp=firefox&pbk=13nLTYkdBEFR-A4CfK2beOx-5LKEsXh1QHPq8Kt52BQ&sid=7271129440ade8fa&type=tcp&headerType=none#TR%20%F0%9F%87%B9%F0%9F%87%B7%20%7C%20%40Raydikalx%20%7C%2043E0BE
+vless://9c794bb7-54fe-4acd-844a-a26209af36c3@45.144.52.65:8443?encryption=none&security=reality&sni=vk.ru&fp=firefox&pbk=zdUSjR5iPKcmOOUbSFQQ0pCYjGGVJMRBMD6_F3_wBEs&sid=4d2cf3&type=grpc#FI%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%40Raydikalx%20%7C%20C90161
+vless://9c794bb7-54fe-4acd-844a-a26209af36c3@5.39.250.208:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=lv1.formatconnection.icu&fp=firefox&pbk=13nLTYkdBEFR-A4CfK2beOx-5LKEsXh1QHPq8Kt52BQ&sid=7271129440ade8fa&type=tcp&headerType=none#FI%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%40Raydikalx%20%7C%201ABB06
+vless://76b6a658-ce80-4500-b24d-404c94639ac6@50.7.44.28:2091?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=1N6AW5YuEwBoYcZK5KuugDzBHsa0NKZMT8QI-EmyL0k&sid=08a4b1f473932632&type=tcp&headerType=none&host=www.apple.com#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%40Raydikalx%20%7C%202992D9
+vless://9c794bb7-54fe-4acd-844a-a26209af36c3@69.42.222.165:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=api.moscowvibe.fyi&fp=firefox&pbk=ST900c3lnBenLZfgTP95GPCXNm2dOpwQ7R5WShAKjSs&sid=7271129440ade8fa&allowInsecure=1&type=tcp&headerType=none#US%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%40Raydikalx%20%7C%206666FD
+vless://8d4c35bd-d04a-43fe-8390-47133ab90dbf@45.198.54.249:443?encryption=none&security=reality&sni=6a4a06t.es3.h1clayd.click&fp=chrome&pbk=rHCPMrwRVCwxdwv4YOCso7zlYTPoX8w7x1f5Yqv2bGM&sid=b73ab21227d33c1e&type=tcp&headerType=none#ES%20%F0%9F%87%AA%F0%9F%87%B8%20%7C%20%40Raydikalx%20%7C%20787C90
+vless://a346c521-7a7f-452b-9356-a4893feb5982@94.103.2.109:8451?encryption=none&security=reality&sni=github.com&fp=firefox&pbk=FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0&type=grpc&authority=&serviceName=GunService&mode=gun#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20%40Raydikalx%20%7C%206EC497
+vless://a346c521-7a7f-452b-9356-a4893feb5982@94.103.2.23:8451?encryption=none&security=reality&sni=github.com&fp=firefox&pbk=FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0&type=grpc&authority=&serviceName=GunService&mode=gun#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20%40Raydikalx%20%7C%20C714B4
 ```
 
 ## 机场推荐
