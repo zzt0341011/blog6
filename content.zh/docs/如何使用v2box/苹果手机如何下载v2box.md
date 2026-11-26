@@ -11,16 +11,25 @@ v2box是一个多平台的网络代理工具，支持多种协议，包括在ios
 - 友情提示：部分 ID 可能失效，更换即可
 - 下载完应用后请立即退出苹果账号
 - 请务必在 **App Store** 登录，不要在系统设置中登录
-- 最后更新时间：2026年10月02日
+- 最后更新时间：2026年11月26日
 
 ```
-15949487368@163.com ---- nZUy9dtqC5
-KevizpiMe644@icloud.com ---- jBh1Vj8EH3
-13973516499@163.com ---- CNkYmfFQC1
-15266540367@163.com ---- CUBw82Syzr
-robertwang380@gmail.com ---- fgKXq3uWA6
-18389589711@163.com ---- 2btVt1a5cu
-jarvarisrivetteuf3409@gmail.com ---- VG7j2eeg4C
+| 账号 (Email) | 密码 (Password) |
+| --- | --- |
+| 1365754042@qq.com | xMnB7z8abv |
+| sh3298809@126.com | YJQkkKF3MF |
+| 18566138789@163.com | CYkpJPf1JG |
+| 18566138789@163.com | w8ct2qdsHT |
+| 15623509212@163.com | Nuj4Hr42qZ |
+| 15173942116@163.com | 75h8PeU5hE |
+| 18671283178@163.com | hA8aBqnd7s |
+| 18663137660@163.com | NcdPUeCn8R |
+| 18603998568@163.com | NW6ew5HkUA |
+| michelleqmrwi3@gmail.com | gM7H6p96py |
+| 13823532174@163.com | 6kxMBQRUQ7 |
+| 15668085691@163.com | bQDk2zT81R |
+| makicom.429@i.softbank.jp | ddND3436 |
+| 18663137660@163.com | MDyB6RGt9T |
 
 ```
 
