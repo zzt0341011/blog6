@@ -1,4 +1,4 @@
-## Free V2box Nodes, Updated 13/11/2026
+## Free V2box Nodes, Updated 03/12/2026
 
 ### Free nodes, tested and available on the same day, just import them into the hiddify next client to use
 
@@ -14,17 +14,15 @@
 
 
 ```
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.66:8080?#shadowsocks-1827146769
-vless://18ce1302-4e37-4eac-bd4f-e3e0a983e589@45.76.98.127:443?encryption=none&security=reality&sni=itunes.apple.com&fp=chrome&pbk=LZR1ZQzdHDSdooxAImvxEjFIs-gebEP3zf0J6V3qVSI&sid=49fa0dad&type=ws&host=itunes.apple.com&path=%2Fws#vless-1884061323
-hysteria2://3d7634af8cb2c6cb4bac1c0efad8b43d@152.67.200.82:50160?sni=t.me&insecure=1#hysteria2-1832880243
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?sni=https%3A%2F%2Ft.me%2Fwangcai2%E2%81%BF%C3%9F&insecure=1#hysteria2-1853331439
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@149.22.87.241:443?#shadowsocks-1827146287
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@149.22.87.204:443?#shadowsocks-1827146197
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@149.22.95.183:443?#shadowsocks-1827146224
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@37.19.198.160:443?#shadowsocks-1827146248
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.27:19999?#shadowsocks-1875023009
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.176.204.18:19999?#shadowsocks-1875023013
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@178.83.185.156:8080?#shadowsocks-1830344687
+vless://d27a232b-de94-4204-9bae-b0c243c6b93c@167.82.101.251:443?encryption=none&security=tls&sni=default.ssl.fastly.net&type=ws&host=newip.global.ssl.fastly.neT.&path=%2F#%F0%9F%87%BA%F0%9F%87%B8%20US%E7%BE%8E%E5%9C%8B%E4%B8%A8yoyapai.com
+trojan://humanity@www.ignitelimit.com:443?security=tls&type=ws&path=%2Fassignment#%E7%BE%8E%E5%9C%8B%E4%B8%A8yoyapai.com
+vless://6680846a-8a57-4dfd-9a0e-63209cfc8535@support.zoom.us:443?encryption=none&security=tls&sni=support.zoom.us.yxls.eu.cc&fp=chrome&type=ws&host=support.zoom.us.yxls.eu.cc&path=%2Fsg-amz#%F0%9F%87%BA%F0%9F%87%B8US%E7%BE%8E%E5%9C%8B%E4%B8%A8yoyapai.com
+vless://407ecce0-dc85-465f-89f5-e520e9378baf@104.24.9.6:443?encryption=none&security=tls&sni=ld.223350.xyz&fp=chrome&ech=cloudflare-ech.com%2Bhttps%3A%2F%2Fdns.alidns.com%2Fdns-query&type=ws&host=ld.223350.xyz&path=%2F#%F0%9F%87%BA%F0%9F%87%B8US%E7%BE%8E%E5%9C%8B%E4%B8%A8yoyapai.com
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@www.cnae.top:443?encryption=none&security=tls&sni=t1s1.rittbo.kdns.fr&type=ws&host=t1s1.rittbo.kdns.fr&path=%2F#%F0%9F%87%BA%F0%9F%87%B8US%E7%BE%8E%E5%9C%8B%E4%B8%A8yoyapai.com
+vless://3e7cede4-721a-4807-b0a2-5fe6586af907@45.194.10.135:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=storage.yandex.net&fp=firefox&pbk=L3X1eh1Jq_6PKJ6LlwjgiWq0XNaDOqCVKgIElJ5nkVA&sid=2cfb5a0ae8ab0cb0&type=tcp&headerType=none#%F0%9F%87%B1%F0%9F%87%B9LT%E7%AB%8B%E9%99%B6%E5%AE%9B%E4%B8%A8yoyapai.com
+vless://7f89560c-b9f0-4c56-b3e0-1b1bdafe0b08@45.195.137.119:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=storage.yandex.net&fp=chrome&pbk=IdqrygjwHBEMCOamBl7a504TVk6uMAtTRj0xLWcFcxY&sid=e3d38cee79d4f94c&type=tcp&headerType=none#%F0%9F%87%A8%F0%9F%87%ADCH%E7%91%9E%E5%A3%AB%E4%B8%A8yoyapai.com
+vless://3e7cede4-721a-4807-b0a2-5fe6586af907@45.194.10.67:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=storage.yandex.net&fp=firefox&pbk=L3X1eh1Jq_6PKJ6LlwjgiWq0XNaDOqCVKgIElJ5nkVA&sid=2cfb5a0ae8ab0cb0&type=tcp&headerType=none#%F0%9F%87%B1%F0%9F%87%B9LT%E7%AB%8B%E9%99%B6%E5%AE%9B%E4%B8%A8yoyapai.com
+vless://eeb6823c-b926-4ea2-866a-5542edd26e59@cf.090227.xyz:443?encryption=none&security=tls&sni=t1s1.rittbo.kdns.fr&fp=chrome&ech=cloudflare-ech.com%2Bhttps%3A%2F%2Fdns.alidns.com%2Fdns-query&type=ws&host=t1s1.rittbo.kdns.fr&path=%2F#%F0%9F%87%BA%F0%9F%87%B8US%E7%BE%8E%E5%9C%8B%E4%B8%A8yoyapai.com
 ```
 
 ## Recommended Services
